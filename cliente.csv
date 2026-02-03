@@ -1,0 +1,3001 @@
+﻿id,nome,cidade,idade
+1,Bruno 1,Fortaleza,40
+2,Gabriel 2,Rio de Janeiro,57
+3,Eduardo 3,Rio de Janeiro,37
+4,Helena 4,Curitiba,20
+5,Juliana 5,Salvador,40
+6,Helena 6,Porto Alegre,71
+7,Igor 7,Curitiba,66
+8,Ana 8,Belo Horizonte,62
+9,Gabriel 9,Salvador,66
+10,Carlos 10,Porto Alegre,64
+11,Fernanda 11,Belo Horizonte,32
+12,Carlos 12,São Paulo,30
+13,Ana 13,Rio de Janeiro,69
+14,Igor 14,Rio de Janeiro,22
+15,Igor 15,São Paulo,80
+16,Fernanda 16,Rio de Janeiro,44
+17,Ana 17,Rio de Janeiro,30
+18,Bruno 18,Porto Alegre,59
+19,Helena 19,Belo Horizonte,63
+20,Daniela 20,Belo Horizonte,53
+21,Fernanda 21,Curitiba,68
+22,Carlos 22,Belo Horizonte,75
+23,Gabriel 23,Fortaleza,62
+24,Juliana 24,São Paulo,59
+25,Bruno 25,Porto Alegre,65
+26,Juliana 26,Salvador,77
+27,Carlos 27,Porto Alegre,24
+28,Eduardo 28,Curitiba,58
+29,Fernanda 29,Fortaleza,43
+30,Bruno 30,Porto Alegre,57
+31,Carlos 31,Porto Alegre,18
+32,Igor 32,Fortaleza,67
+33,Igor 33,Rio de Janeiro,70
+34,Eduardo 34,Curitiba,60
+35,Daniela 35,Salvador,58
+36,Bruno 36,Belo Horizonte,65
+37,Igor 37,Recife,27
+38,Ana 38,Rio de Janeiro,57
+39,Fernanda 39,Recife,38
+40,Daniela 40,São Paulo,32
+41,Juliana 41,Recife,48
+42,Fernanda 42,Recife,18
+43,Fernanda 43,Fortaleza,69
+44,Helena 44,Porto Alegre,26
+45,Gabriel 45,Rio de Janeiro,20
+46,Igor 46,Recife,37
+47,Ana 47,São Paulo,36
+48,Eduardo 48,São Paulo,52
+49,Daniela 49,Curitiba,45
+50,Helena 50,Porto Alegre,35
+51,Fernanda 51,Salvador,22
+52,Fernanda 52,Salvador,60
+53,Fernanda 53,Fortaleza,46
+54,Juliana 54,Curitiba,55
+55,Ana 55,Fortaleza,28
+56,Bruno 56,Recife,49
+57,Eduardo 57,Salvador,29
+58,Gabriel 58,Salvador,70
+59,Eduardo 59,Porto Alegre,20
+60,Juliana 60,São Paulo,24
+61,Helena 61,Recife,76
+62,Helena 62,São Paulo,41
+63,Helena 63,Fortaleza,52
+64,Juliana 64,São Paulo,73
+65,Juliana 65,Belo Horizonte,47
+66,Ana 66,Salvador,21
+67,Fernanda 67,Recife,28
+68,Eduardo 68,Recife,36
+69,Daniela 69,Recife,25
+70,Daniela 70,São Paulo,33
+71,Ana 71,Recife,64
+72,Bruno 72,Belo Horizonte,57
+73,Eduardo 73,Fortaleza,37
+74,Carlos 74,Fortaleza,21
+75,Igor 75,Recife,62
+76,Ana 76,Recife,41
+77,Daniela 77,Salvador,30
+78,Helena 78,Porto Alegre,70
+79,Igor 79,São Paulo,75
+80,Daniela 80,Salvador,23
+81,Igor 81,Fortaleza,28
+82,Ana 82,Fortaleza,49
+83,Carlos 83,Rio de Janeiro,42
+84,Helena 84,Curitiba,72
+85,Daniela 85,Rio de Janeiro,54
+86,Ana 86,Porto Alegre,18
+87,Bruno 87,Salvador,45
+88,Gabriel 88,Curitiba,51
+89,Carlos 89,São Paulo,37
+90,Fernanda 90,Fortaleza,57
+91,Juliana 91,Fortaleza,39
+92,Ana 92,Belo Horizonte,76
+93,Gabriel 93,Porto Alegre,77
+94,Eduardo 94,Belo Horizonte,53
+95,Igor 95,Curitiba,38
+96,Gabriel 96,Salvador,77
+97,Ana 97,Belo Horizonte,46
+98,Bruno 98,Salvador,55
+99,Gabriel 99,Porto Alegre,19
+100,Bruno 100,Porto Alegre,60
+101,Igor 101,Fortaleza,37
+102,Fernanda 102,Salvador,78
+103,Daniela 103,Salvador,50
+104,Helena 104,Porto Alegre,43
+105,Carlos 105,Rio de Janeiro,58
+106,Ana 106,São Paulo,60
+107,Carlos 107,Belo Horizonte,45
+108,Juliana 108,São Paulo,32
+109,Eduardo 109,Fortaleza,80
+110,Gabriel 110,Porto Alegre,56
+111,Daniela 111,Rio de Janeiro,72
+112,Juliana 112,Fortaleza,34
+113,Helena 113,Recife,68
+114,Gabriel 114,Recife,28
+115,Eduardo 115,Recife,57
+116,Helena 116,Curitiba,18
+117,Carlos 117,Recife,57
+118,Fernanda 118,Curitiba,55
+119,Daniela 119,São Paulo,64
+120,Juliana 120,Fortaleza,69
+121,Carlos 121,São Paulo,57
+122,Igor 122,Curitiba,42
+123,Fernanda 123,Rio de Janeiro,79
+124,Carlos 124,Fortaleza,35
+125,Eduardo 125,Recife,19
+126,Eduardo 126,Salvador,27
+127,Bruno 127,São Paulo,33
+128,Daniela 128,Salvador,69
+129,Ana 129,Porto Alegre,71
+130,Fernanda 130,Belo Horizonte,31
+131,Carlos 131,Recife,34
+132,Bruno 132,São Paulo,49
+133,Ana 133,Belo Horizonte,31
+134,Fernanda 134,Curitiba,65
+135,Igor 135,Salvador,57
+136,Bruno 136,Porto Alegre,37
+137,Ana 137,Fortaleza,32
+138,Gabriel 138,Curitiba,30
+139,Gabriel 139,Porto Alegre,26
+140,Bruno 140,Curitiba,78
+141,Igor 141,Salvador,59
+142,Gabriel 142,Recife,24
+143,Juliana 143,Rio de Janeiro,30
+144,Ana 144,Porto Alegre,30
+145,Igor 145,Rio de Janeiro,22
+146,Bruno 146,São Paulo,76
+147,Igor 147,Rio de Janeiro,49
+148,Gabriel 148,Porto Alegre,65
+149,Bruno 149,Porto Alegre,36
+150,Fernanda 150,Recife,52
+151,Ana 151,Recife,36
+152,Bruno 152,Rio de Janeiro,66
+153,Fernanda 153,Fortaleza,78
+154,Bruno 154,São Paulo,20
+155,Bruno 155,Porto Alegre,59
+156,Gabriel 156,Curitiba,55
+157,Igor 157,Recife,74
+158,Daniela 158,Fortaleza,43
+159,Juliana 159,Fortaleza,58
+160,Daniela 160,Curitiba,25
+161,Carlos 161,Fortaleza,41
+162,Daniela 162,Recife,60
+163,Igor 163,Porto Alegre,71
+164,Daniela 164,Belo Horizonte,56
+165,Helena 165,Fortaleza,72
+166,Fernanda 166,Porto Alegre,63
+167,Helena 167,Belo Horizonte,60
+168,Gabriel 168,Curitiba,27
+169,Juliana 169,Recife,54
+170,Helena 170,Porto Alegre,61
+171,Igor 171,Salvador,29
+172,Daniela 172,Rio de Janeiro,22
+173,Gabriel 173,Salvador,51
+174,Helena 174,Recife,74
+175,Eduardo 175,Fortaleza,53
+176,Juliana 176,São Paulo,21
+177,Daniela 177,Belo Horizonte,49
+178,Eduardo 178,São Paulo,68
+179,Carlos 179,Porto Alegre,68
+180,Eduardo 180,Fortaleza,43
+181,Helena 181,Salvador,45
+182,Bruno 182,Recife,19
+183,Bruno 183,São Paulo,20
+184,Igor 184,Belo Horizonte,32
+185,Carlos 185,Recife,55
+186,Carlos 186,São Paulo,21
+187,Ana 187,Belo Horizonte,44
+188,Helena 188,Curitiba,25
+189,Daniela 189,Salvador,25
+190,Ana 190,Fortaleza,71
+191,Daniela 191,São Paulo,20
+192,Helena 192,Porto Alegre,19
+193,Gabriel 193,Curitiba,28
+194,Eduardo 194,Porto Alegre,63
+195,Juliana 195,Curitiba,37
+196,Gabriel 196,Curitiba,75
+197,Bruno 197,São Paulo,42
+198,Bruno 198,Belo Horizonte,68
+199,Fernanda 199,Rio de Janeiro,50
+200,Carlos 200,Salvador,73
+201,Bruno 201,São Paulo,61
+202,Ana 202,Fortaleza,66
+203,Daniela 203,Belo Horizonte,74
+204,Carlos 204,São Paulo,28
+205,Eduardo 205,Salvador,58
+206,Helena 206,Salvador,44
+207,Ana 207,Porto Alegre,20
+208,Bruno 208,São Paulo,21
+209,Eduardo 209,Curitiba,30
+210,Carlos 210,São Paulo,42
+211,Gabriel 211,Fortaleza,65
+212,Helena 212,Rio de Janeiro,34
+213,Gabriel 213,Fortaleza,37
+214,Fernanda 214,Salvador,46
+215,Helena 215,Porto Alegre,27
+216,Juliana 216,Porto Alegre,42
+217,Eduardo 217,São Paulo,73
+218,Helena 218,Recife,78
+219,Eduardo 219,Fortaleza,36
+220,Juliana 220,São Paulo,22
+221,Igor 221,Rio de Janeiro,36
+222,Igor 222,Porto Alegre,34
+223,Bruno 223,Curitiba,19
+224,Juliana 224,Curitiba,54
+225,Igor 225,Belo Horizonte,69
+226,Helena 226,Curitiba,42
+227,Gabriel 227,Salvador,26
+228,Carlos 228,Fortaleza,54
+229,Carlos 229,Recife,71
+230,Daniela 230,Salvador,30
+231,Daniela 231,Salvador,75
+232,Carlos 232,Rio de Janeiro,38
+233,Fernanda 233,Fortaleza,64
+234,Bruno 234,Rio de Janeiro,39
+235,Bruno 235,Curitiba,53
+236,Bruno 236,Porto Alegre,37
+237,Juliana 237,Salvador,76
+238,Ana 238,Rio de Janeiro,37
+239,Ana 239,Fortaleza,43
+240,Helena 240,Salvador,63
+241,Daniela 241,Fortaleza,51
+242,Igor 242,São Paulo,62
+243,Igor 243,Rio de Janeiro,20
+244,Fernanda 244,Curitiba,79
+245,Carlos 245,São Paulo,72
+246,Ana 246,Fortaleza,63
+247,Gabriel 247,Fortaleza,24
+248,Igor 248,Porto Alegre,42
+249,Helena 249,Salvador,21
+250,Daniela 250,Fortaleza,76
+251,Gabriel 251,Rio de Janeiro,61
+252,Ana 252,Belo Horizonte,51
+253,Carlos 253,Recife,52
+254,Daniela 254,Curitiba,70
+255,Eduardo 255,Rio de Janeiro,53
+256,Helena 256,Curitiba,53
+257,Fernanda 257,Curitiba,24
+258,Igor 258,Curitiba,57
+259,Gabriel 259,Porto Alegre,66
+260,Carlos 260,São Paulo,50
+261,Juliana 261,Curitiba,49
+262,Igor 262,Porto Alegre,18
+263,Ana 263,Belo Horizonte,73
+264,Daniela 264,Fortaleza,29
+265,Gabriel 265,Fortaleza,53
+266,Igor 266,Fortaleza,35
+267,Juliana 267,Fortaleza,23
+268,Gabriel 268,Curitiba,80
+269,Fernanda 269,São Paulo,70
+270,Eduardo 270,Curitiba,22
+271,Igor 271,Salvador,78
+272,Ana 272,Salvador,31
+273,Gabriel 273,Rio de Janeiro,36
+274,Juliana 274,São Paulo,59
+275,Bruno 275,Curitiba,47
+276,Bruno 276,Curitiba,32
+277,Juliana 277,Salvador,30
+278,Bruno 278,Fortaleza,40
+279,Ana 279,São Paulo,50
+280,Eduardo 280,Recife,24
+281,Gabriel 281,Porto Alegre,74
+282,Bruno 282,Porto Alegre,27
+283,Bruno 283,Porto Alegre,23
+284,Igor 284,Porto Alegre,56
+285,Igor 285,Recife,54
+286,Juliana 286,Recife,50
+287,Bruno 287,Belo Horizonte,69
+288,Gabriel 288,Porto Alegre,49
+289,Gabriel 289,Rio de Janeiro,72
+290,Eduardo 290,Porto Alegre,18
+291,Ana 291,Belo Horizonte,41
+292,Igor 292,São Paulo,65
+293,Bruno 293,São Paulo,59
+294,Carlos 294,Fortaleza,40
+295,Fernanda 295,Recife,71
+296,Fernanda 296,Fortaleza,42
+297,Helena 297,Rio de Janeiro,43
+298,Daniela 298,Fortaleza,77
+299,Eduardo 299,Rio de Janeiro,68
+300,Eduardo 300,Fortaleza,21
+301,Daniela 301,São Paulo,67
+302,Juliana 302,Rio de Janeiro,59
+303,Carlos 303,Rio de Janeiro,35
+304,Daniela 304,Porto Alegre,68
+305,Ana 305,Fortaleza,78
+306,Juliana 306,São Paulo,35
+307,Daniela 307,Rio de Janeiro,35
+308,Fernanda 308,São Paulo,70
+309,Daniela 309,Porto Alegre,65
+310,Carlos 310,Fortaleza,80
+311,Igor 311,Rio de Janeiro,70
+312,Fernanda 312,Salvador,49
+313,Helena 313,Porto Alegre,79
+314,Ana 314,São Paulo,23
+315,Helena 315,Salvador,40
+316,Ana 316,Curitiba,64
+317,Juliana 317,Rio de Janeiro,66
+318,Gabriel 318,Recife,33
+319,Juliana 319,São Paulo,47
+320,Igor 320,São Paulo,32
+321,Carlos 321,Porto Alegre,42
+322,Fernanda 322,Curitiba,23
+323,Eduardo 323,Curitiba,33
+324,Bruno 324,Curitiba,18
+325,Daniela 325,Salvador,45
+326,Ana 326,São Paulo,74
+327,Ana 327,São Paulo,23
+328,Gabriel 328,Belo Horizonte,50
+329,Bruno 329,Rio de Janeiro,64
+330,Ana 330,Rio de Janeiro,70
+331,Igor 331,Rio de Janeiro,40
+332,Bruno 332,Fortaleza,73
+333,Eduardo 333,Porto Alegre,41
+334,Helena 334,Curitiba,30
+335,Bruno 335,Rio de Janeiro,77
+336,Bruno 336,Salvador,65
+337,Igor 337,Rio de Janeiro,34
+338,Bruno 338,Porto Alegre,62
+339,Igor 339,Fortaleza,48
+340,Helena 340,Salvador,23
+341,Daniela 341,São Paulo,46
+342,Ana 342,Belo Horizonte,38
+343,Ana 343,Porto Alegre,68
+344,Gabriel 344,São Paulo,51
+345,Daniela 345,Fortaleza,72
+346,Helena 346,Porto Alegre,42
+347,Gabriel 347,Fortaleza,70
+348,Carlos 348,Belo Horizonte,45
+349,Bruno 349,Belo Horizonte,22
+350,Daniela 350,Recife,59
+351,Fernanda 351,Rio de Janeiro,74
+352,Igor 352,Porto Alegre,25
+353,Helena 353,Salvador,49
+354,Helena 354,Recife,19
+355,Gabriel 355,Curitiba,62
+356,Juliana 356,Rio de Janeiro,53
+357,Carlos 357,Belo Horizonte,70
+358,Gabriel 358,Recife,70
+359,Daniela 359,Porto Alegre,80
+360,Fernanda 360,Salvador,46
+361,Carlos 361,Salvador,24
+362,Eduardo 362,Belo Horizonte,52
+363,Fernanda 363,Salvador,41
+364,Fernanda 364,São Paulo,64
+365,Juliana 365,Fortaleza,62
+366,Bruno 366,Porto Alegre,69
+367,Juliana 367,Recife,38
+368,Carlos 368,Porto Alegre,32
+369,Igor 369,Rio de Janeiro,36
+370,Fernanda 370,Belo Horizonte,29
+371,Juliana 371,Porto Alegre,72
+372,Juliana 372,Rio de Janeiro,26
+373,Eduardo 373,Fortaleza,77
+374,Eduardo 374,Curitiba,60
+375,Igor 375,Curitiba,57
+376,Fernanda 376,Salvador,57
+377,Juliana 377,Salvador,54
+378,Carlos 378,Rio de Janeiro,59
+379,Juliana 379,Fortaleza,55
+380,Bruno 380,Belo Horizonte,60
+381,Ana 381,São Paulo,62
+382,Eduardo 382,Rio de Janeiro,27
+383,Gabriel 383,Curitiba,80
+384,Eduardo 384,Salvador,53
+385,Ana 385,Rio de Janeiro,38
+386,Gabriel 386,Rio de Janeiro,31
+387,Helena 387,Belo Horizonte,66
+388,Carlos 388,Belo Horizonte,68
+389,Bruno 389,Rio de Janeiro,71
+390,Carlos 390,Porto Alegre,76
+391,Daniela 391,São Paulo,23
+392,Helena 392,Salvador,50
+393,Igor 393,Recife,80
+394,Juliana 394,São Paulo,42
+395,Juliana 395,Belo Horizonte,53
+396,Juliana 396,Belo Horizonte,57
+397,Igor 397,Rio de Janeiro,36
+398,Bruno 398,Rio de Janeiro,51
+399,Igor 399,Belo Horizonte,36
+400,Fernanda 400,Salvador,58
+401,Igor 401,São Paulo,24
+402,Eduardo 402,Belo Horizonte,24
+403,Gabriel 403,Belo Horizonte,51
+404,Bruno 404,Fortaleza,19
+405,Igor 405,Curitiba,44
+406,Fernanda 406,Curitiba,23
+407,Eduardo 407,São Paulo,71
+408,Juliana 408,Rio de Janeiro,32
+409,Ana 409,Curitiba,49
+410,Ana 410,Recife,51
+411,Eduardo 411,Salvador,73
+412,Bruno 412,Fortaleza,43
+413,Bruno 413,Curitiba,28
+414,Carlos 414,Recife,28
+415,Carlos 415,São Paulo,42
+416,Ana 416,Rio de Janeiro,41
+417,Eduardo 417,Fortaleza,40
+418,Ana 418,Recife,75
+419,Bruno 419,Curitiba,27
+420,Carlos 420,Fortaleza,53
+421,Fernanda 421,Fortaleza,77
+422,Helena 422,Salvador,30
+423,Gabriel 423,Curitiba,38
+424,Igor 424,Fortaleza,40
+425,Juliana 425,Recife,76
+426,Carlos 426,Salvador,56
+427,Helena 427,Recife,50
+428,Igor 428,Rio de Janeiro,61
+429,Helena 429,São Paulo,32
+430,Igor 430,Fortaleza,77
+431,Juliana 431,Porto Alegre,20
+432,Igor 432,Rio de Janeiro,78
+433,Igor 433,Belo Horizonte,59
+434,Igor 434,Fortaleza,69
+435,Gabriel 435,Fortaleza,78
+436,Ana 436,Porto Alegre,36
+437,Daniela 437,Porto Alegre,46
+438,Bruno 438,Fortaleza,72
+439,Igor 439,Curitiba,58
+440,Juliana 440,Porto Alegre,25
+441,Igor 441,Rio de Janeiro,31
+442,Bruno 442,Recife,44
+443,Eduardo 443,São Paulo,73
+444,Juliana 444,Fortaleza,21
+445,Carlos 445,Recife,40
+446,Igor 446,Porto Alegre,36
+447,Ana 447,Rio de Janeiro,50
+448,Ana 448,Rio de Janeiro,26
+449,Ana 449,Salvador,30
+450,Daniela 450,Rio de Janeiro,45
+451,Carlos 451,Recife,63
+452,Carlos 452,Recife,34
+453,Fernanda 453,Belo Horizonte,36
+454,Daniela 454,Curitiba,27
+455,Daniela 455,São Paulo,19
+456,Fernanda 456,Recife,69
+457,Bruno 457,Belo Horizonte,46
+458,Daniela 458,Porto Alegre,42
+459,Igor 459,Belo Horizonte,55
+460,Ana 460,Rio de Janeiro,80
+461,Juliana 461,Curitiba,53
+462,Carlos 462,Porto Alegre,35
+463,Ana 463,Recife,29
+464,Juliana 464,Porto Alegre,69
+465,Gabriel 465,Porto Alegre,49
+466,Eduardo 466,Fortaleza,46
+467,Ana 467,Salvador,43
+468,Ana 468,Rio de Janeiro,34
+469,Fernanda 469,Porto Alegre,31
+470,Bruno 470,Recife,68
+471,Daniela 471,Recife,70
+472,Helena 472,Belo Horizonte,28
+473,Helena 473,Curitiba,71
+474,Juliana 474,Belo Horizonte,50
+475,Daniela 475,São Paulo,55
+476,Juliana 476,Porto Alegre,50
+477,Carlos 477,Belo Horizonte,41
+478,Fernanda 478,Belo Horizonte,58
+479,Helena 479,São Paulo,29
+480,Gabriel 480,São Paulo,67
+481,Igor 481,Porto Alegre,35
+482,Fernanda 482,Rio de Janeiro,71
+483,Carlos 483,Salvador,70
+484,Ana 484,Porto Alegre,54
+485,Daniela 485,Fortaleza,79
+486,Helena 486,Porto Alegre,68
+487,Fernanda 487,Recife,45
+488,Eduardo 488,Recife,63
+489,Helena 489,Porto Alegre,71
+490,Daniela 490,Salvador,65
+491,Eduardo 491,Recife,19
+492,Carlos 492,Curitiba,48
+493,Carlos 493,Belo Horizonte,49
+494,Bruno 494,Curitiba,23
+495,Gabriel 495,Salvador,21
+496,Igor 496,São Paulo,39
+497,Carlos 497,São Paulo,34
+498,Ana 498,Fortaleza,50
+499,Igor 499,Curitiba,40
+500,Fernanda 500,Rio de Janeiro,36
+501,Gabriel 501,Salvador,67
+502,Carlos 502,Recife,21
+503,Daniela 503,Salvador,37
+504,Igor 504,Rio de Janeiro,21
+505,Igor 505,Recife,65
+506,Gabriel 506,Curitiba,29
+507,Helena 507,Recife,74
+508,Eduardo 508,Salvador,77
+509,Gabriel 509,Curitiba,45
+510,Eduardo 510,Belo Horizonte,57
+511,Fernanda 511,São Paulo,22
+512,Helena 512,Recife,21
+513,Fernanda 513,São Paulo,36
+514,Fernanda 514,Salvador,69
+515,Ana 515,São Paulo,45
+516,Fernanda 516,Salvador,64
+517,Bruno 517,Belo Horizonte,40
+518,Bruno 518,Recife,64
+519,Gabriel 519,Belo Horizonte,22
+520,Eduardo 520,Porto Alegre,38
+521,Helena 521,São Paulo,50
+522,Fernanda 522,São Paulo,30
+523,Juliana 523,Porto Alegre,40
+524,Helena 524,São Paulo,57
+525,Helena 525,Recife,48
+526,Igor 526,Porto Alegre,72
+527,Fernanda 527,Porto Alegre,41
+528,Bruno 528,Rio de Janeiro,61
+529,Fernanda 529,Recife,61
+530,Bruno 530,São Paulo,27
+531,Igor 531,Recife,53
+532,Eduardo 532,Salvador,46
+533,Juliana 533,Porto Alegre,62
+534,Daniela 534,Rio de Janeiro,53
+535,Helena 535,São Paulo,64
+536,Eduardo 536,Curitiba,37
+537,Helena 537,Curitiba,18
+538,Bruno 538,Recife,64
+539,Igor 539,Rio de Janeiro,40
+540,Gabriel 540,São Paulo,49
+541,Helena 541,Curitiba,45
+542,Juliana 542,São Paulo,66
+543,Helena 543,Recife,47
+544,Daniela 544,Rio de Janeiro,78
+545,Igor 545,Porto Alegre,20
+546,Gabriel 546,Salvador,45
+547,Eduardo 547,Porto Alegre,33
+548,Bruno 548,São Paulo,41
+549,Helena 549,Rio de Janeiro,45
+550,Carlos 550,Salvador,73
+551,Igor 551,Recife,27
+552,Fernanda 552,Belo Horizonte,36
+553,Igor 553,Porto Alegre,54
+554,Carlos 554,Salvador,39
+555,Gabriel 555,Porto Alegre,28
+556,Eduardo 556,Rio de Janeiro,24
+557,Bruno 557,Recife,29
+558,Carlos 558,Salvador,19
+559,Bruno 559,Recife,70
+560,Igor 560,Salvador,68
+561,Igor 561,Porto Alegre,38
+562,Ana 562,Belo Horizonte,55
+563,Carlos 563,Fortaleza,50
+564,Daniela 564,Recife,72
+565,Igor 565,Salvador,55
+566,Eduardo 566,Porto Alegre,47
+567,Juliana 567,Salvador,71
+568,Helena 568,Rio de Janeiro,30
+569,Juliana 569,Salvador,56
+570,Juliana 570,Fortaleza,41
+571,Helena 571,Salvador,57
+572,Gabriel 572,Rio de Janeiro,68
+573,Eduardo 573,Recife,71
+574,Fernanda 574,Curitiba,20
+575,Helena 575,Rio de Janeiro,33
+576,Helena 576,Porto Alegre,54
+577,Ana 577,São Paulo,53
+578,Eduardo 578,Fortaleza,22
+579,Fernanda 579,Belo Horizonte,55
+580,Bruno 580,São Paulo,21
+581,Daniela 581,Fortaleza,23
+582,Carlos 582,Fortaleza,61
+583,Igor 583,Curitiba,79
+584,Igor 584,Belo Horizonte,27
+585,Ana 585,Fortaleza,62
+586,Ana 586,Salvador,23
+587,Carlos 587,São Paulo,58
+588,Fernanda 588,Rio de Janeiro,21
+589,Bruno 589,Rio de Janeiro,80
+590,Gabriel 590,Fortaleza,19
+591,Fernanda 591,Salvador,61
+592,Igor 592,Belo Horizonte,50
+593,Helena 593,Belo Horizonte,64
+594,Igor 594,Belo Horizonte,46
+595,Carlos 595,Rio de Janeiro,47
+596,Ana 596,Recife,34
+597,Carlos 597,Recife,46
+598,Daniela 598,São Paulo,67
+599,Carlos 599,Belo Horizonte,54
+600,Gabriel 600,Curitiba,63
+601,Igor 601,São Paulo,24
+602,Gabriel 602,Rio de Janeiro,27
+603,Daniela 603,Recife,52
+604,Ana 604,Salvador,50
+605,Daniela 605,Recife,52
+606,Gabriel 606,Salvador,66
+607,Gabriel 607,Salvador,49
+608,Daniela 608,Fortaleza,35
+609,Daniela 609,São Paulo,26
+610,Fernanda 610,Salvador,31
+611,Igor 611,Fortaleza,37
+612,Carlos 612,Fortaleza,56
+613,Juliana 613,Fortaleza,33
+614,Daniela 614,Porto Alegre,36
+615,Igor 615,Rio de Janeiro,76
+616,Bruno 616,São Paulo,19
+617,Eduardo 617,Salvador,45
+618,Eduardo 618,Fortaleza,47
+619,Ana 619,Fortaleza,27
+620,Fernanda 620,Fortaleza,23
+621,Juliana 621,Salvador,40
+622,Gabriel 622,Recife,41
+623,Ana 623,Salvador,53
+624,Daniela 624,Rio de Janeiro,18
+625,Bruno 625,Salvador,34
+626,Igor 626,Recife,29
+627,Eduardo 627,Salvador,72
+628,Bruno 628,Rio de Janeiro,77
+629,Fernanda 629,Belo Horizonte,44
+630,Ana 630,Porto Alegre,59
+631,Daniela 631,Belo Horizonte,43
+632,Ana 632,Belo Horizonte,43
+633,Bruno 633,Fortaleza,33
+634,Daniela 634,Salvador,21
+635,Helena 635,São Paulo,19
+636,Ana 636,Rio de Janeiro,63
+637,Gabriel 637,Recife,33
+638,Igor 638,Curitiba,40
+639,Eduardo 639,Recife,23
+640,Carlos 640,Recife,65
+641,Igor 641,Porto Alegre,29
+642,Carlos 642,Salvador,23
+643,Igor 643,Salvador,49
+644,Gabriel 644,Salvador,49
+645,Igor 645,São Paulo,56
+646,Gabriel 646,Porto Alegre,71
+647,Helena 647,Fortaleza,41
+648,Daniela 648,São Paulo,74
+649,Juliana 649,Fortaleza,18
+650,Juliana 650,Porto Alegre,50
+651,Gabriel 651,Porto Alegre,43
+652,Igor 652,Recife,68
+653,Fernanda 653,Curitiba,65
+654,Bruno 654,Rio de Janeiro,66
+655,Ana 655,Salvador,29
+656,Igor 656,Salvador,56
+657,Bruno 657,Curitiba,78
+658,Gabriel 658,Recife,76
+659,Carlos 659,Curitiba,58
+660,Bruno 660,São Paulo,23
+661,Juliana 661,Fortaleza,29
+662,Daniela 662,Porto Alegre,60
+663,Igor 663,Fortaleza,74
+664,Helena 664,Fortaleza,64
+665,Ana 665,Rio de Janeiro,64
+666,Carlos 666,Rio de Janeiro,46
+667,Gabriel 667,Belo Horizonte,49
+668,Eduardo 668,Belo Horizonte,37
+669,Daniela 669,Fortaleza,66
+670,Ana 670,Recife,75
+671,Eduardo 671,Porto Alegre,30
+672,Helena 672,Rio de Janeiro,55
+673,Carlos 673,Rio de Janeiro,57
+674,Carlos 674,Salvador,26
+675,Igor 675,Porto Alegre,33
+676,Daniela 676,Recife,62
+677,Carlos 677,Recife,30
+678,Daniela 678,Belo Horizonte,76
+679,Carlos 679,Belo Horizonte,26
+680,Helena 680,Salvador,79
+681,Igor 681,São Paulo,24
+682,Igor 682,São Paulo,52
+683,Ana 683,Porto Alegre,18
+684,Gabriel 684,Recife,58
+685,Juliana 685,Fortaleza,62
+686,Igor 686,Porto Alegre,28
+687,Helena 687,Fortaleza,63
+688,Bruno 688,Belo Horizonte,74
+689,Ana 689,São Paulo,70
+690,Ana 690,Recife,42
+691,Juliana 691,Recife,46
+692,Carlos 692,Curitiba,78
+693,Bruno 693,Rio de Janeiro,38
+694,Gabriel 694,Fortaleza,73
+695,Helena 695,Curitiba,38
+696,Daniela 696,Fortaleza,45
+697,Igor 697,Rio de Janeiro,53
+698,Juliana 698,Curitiba,54
+699,Igor 699,Curitiba,32
+700,Daniela 700,São Paulo,73
+701,Bruno 701,Rio de Janeiro,27
+702,Daniela 702,Porto Alegre,68
+703,Gabriel 703,São Paulo,76
+704,Ana 704,Salvador,52
+705,Fernanda 705,Rio de Janeiro,62
+706,Juliana 706,Salvador,33
+707,Igor 707,Curitiba,52
+708,Daniela 708,Fortaleza,56
+709,Carlos 709,Porto Alegre,66
+710,Gabriel 710,Salvador,74
+711,Eduardo 711,Recife,37
+712,Carlos 712,Recife,46
+713,Igor 713,Porto Alegre,23
+714,Fernanda 714,Curitiba,54
+715,Fernanda 715,Curitiba,76
+716,Ana 716,Salvador,45
+717,Helena 717,Belo Horizonte,77
+718,Carlos 718,Salvador,80
+719,Daniela 719,Recife,48
+720,Carlos 720,Salvador,26
+721,Fernanda 721,Belo Horizonte,19
+722,Carlos 722,Salvador,50
+723,Fernanda 723,Belo Horizonte,27
+724,Ana 724,Salvador,43
+725,Helena 725,Recife,60
+726,Carlos 726,Porto Alegre,54
+727,Fernanda 727,Rio de Janeiro,48
+728,Fernanda 728,Belo Horizonte,38
+729,Helena 729,Porto Alegre,44
+730,Carlos 730,Belo Horizonte,77
+731,Juliana 731,Curitiba,27
+732,Bruno 732,Fortaleza,77
+733,Helena 733,Recife,50
+734,Eduardo 734,Porto Alegre,37
+735,Helena 735,Recife,38
+736,Carlos 736,Recife,23
+737,Fernanda 737,Salvador,32
+738,Fernanda 738,Rio de Janeiro,38
+739,Ana 739,Fortaleza,59
+740,Carlos 740,Belo Horizonte,73
+741,Daniela 741,Fortaleza,78
+742,Bruno 742,Fortaleza,69
+743,Juliana 743,Recife,74
+744,Bruno 744,Rio de Janeiro,32
+745,Ana 745,Curitiba,66
+746,Ana 746,Curitiba,68
+747,Igor 747,Recife,29
+748,Carlos 748,Belo Horizonte,67
+749,Juliana 749,Rio de Janeiro,80
+750,Fernanda 750,São Paulo,62
+751,Juliana 751,Belo Horizonte,34
+752,Igor 752,Porto Alegre,38
+753,Fernanda 753,Curitiba,58
+754,Igor 754,Curitiba,80
+755,Fernanda 755,Fortaleza,78
+756,Eduardo 756,Recife,71
+757,Bruno 757,Recife,57
+758,Igor 758,São Paulo,46
+759,Helena 759,Curitiba,35
+760,Carlos 760,Recife,43
+761,Igor 761,Recife,76
+762,Igor 762,Belo Horizonte,63
+763,Igor 763,São Paulo,33
+764,Gabriel 764,Recife,67
+765,Bruno 765,Porto Alegre,45
+766,Bruno 766,Curitiba,18
+767,Igor 767,Salvador,65
+768,Juliana 768,São Paulo,78
+769,Bruno 769,Curitiba,24
+770,Eduardo 770,Recife,54
+771,Eduardo 771,Porto Alegre,79
+772,Daniela 772,São Paulo,78
+773,Gabriel 773,Porto Alegre,77
+774,Gabriel 774,São Paulo,67
+775,Igor 775,Salvador,29
+776,Carlos 776,Salvador,73
+777,Bruno 777,Fortaleza,27
+778,Carlos 778,Porto Alegre,69
+779,Daniela 779,Recife,45
+780,Igor 780,Porto Alegre,74
+781,Helena 781,Rio de Janeiro,28
+782,Bruno 782,Fortaleza,25
+783,Ana 783,Fortaleza,75
+784,Gabriel 784,Porto Alegre,60
+785,Juliana 785,São Paulo,56
+786,Ana 786,Fortaleza,35
+787,Carlos 787,São Paulo,27
+788,Eduardo 788,Belo Horizonte,33
+789,Juliana 789,São Paulo,78
+790,Gabriel 790,Porto Alegre,34
+791,Daniela 791,Fortaleza,30
+792,Gabriel 792,Porto Alegre,50
+793,Juliana 793,Curitiba,35
+794,Juliana 794,Rio de Janeiro,50
+795,Helena 795,Salvador,36
+796,Eduardo 796,São Paulo,59
+797,Igor 797,São Paulo,49
+798,Bruno 798,Belo Horizonte,52
+799,Helena 799,Fortaleza,74
+800,Ana 800,Belo Horizonte,67
+801,Helena 801,Belo Horizonte,23
+802,Eduardo 802,Porto Alegre,19
+803,Bruno 803,Recife,52
+804,Juliana 804,Rio de Janeiro,68
+805,Fernanda 805,Porto Alegre,78
+806,Gabriel 806,Recife,56
+807,Eduardo 807,São Paulo,30
+808,Igor 808,Curitiba,33
+809,Juliana 809,Rio de Janeiro,46
+810,Gabriel 810,São Paulo,31
+811,Fernanda 811,Belo Horizonte,31
+812,Juliana 812,Curitiba,76
+813,Daniela 813,Salvador,25
+814,Gabriel 814,Curitiba,21
+815,Bruno 815,Fortaleza,77
+816,Gabriel 816,São Paulo,19
+817,Helena 817,Porto Alegre,60
+818,Juliana 818,Fortaleza,40
+819,Fernanda 819,Belo Horizonte,24
+820,Bruno 820,Porto Alegre,58
+821,Helena 821,Rio de Janeiro,25
+822,Bruno 822,São Paulo,24
+823,Gabriel 823,Fortaleza,25
+824,Carlos 824,Salvador,51
+825,Gabriel 825,Fortaleza,18
+826,Gabriel 826,Porto Alegre,59
+827,Igor 827,Porto Alegre,45
+828,Juliana 828,Curitiba,25
+829,Fernanda 829,Recife,24
+830,Igor 830,São Paulo,22
+831,Juliana 831,Rio de Janeiro,28
+832,Daniela 832,Porto Alegre,56
+833,Bruno 833,Rio de Janeiro,33
+834,Bruno 834,Salvador,43
+835,Daniela 835,Curitiba,23
+836,Gabriel 836,Rio de Janeiro,27
+837,Helena 837,Porto Alegre,25
+838,Helena 838,Curitiba,19
+839,Bruno 839,Recife,73
+840,Bruno 840,Curitiba,76
+841,Helena 841,Belo Horizonte,74
+842,Fernanda 842,Salvador,44
+843,Daniela 843,São Paulo,72
+844,Carlos 844,Salvador,19
+845,Ana 845,Curitiba,54
+846,Ana 846,São Paulo,65
+847,Juliana 847,Porto Alegre,20
+848,Gabriel 848,Rio de Janeiro,74
+849,Gabriel 849,Fortaleza,54
+850,Juliana 850,Fortaleza,36
+851,Helena 851,Salvador,39
+852,Fernanda 852,Recife,42
+853,Juliana 853,Salvador,19
+854,Bruno 854,Recife,25
+855,Ana 855,Curitiba,51
+856,Fernanda 856,São Paulo,77
+857,Daniela 857,Fortaleza,62
+858,Igor 858,São Paulo,53
+859,Juliana 859,Curitiba,49
+860,Fernanda 860,Salvador,70
+861,Daniela 861,Recife,76
+862,Bruno 862,São Paulo,43
+863,Juliana 863,Rio de Janeiro,70
+864,Igor 864,São Paulo,43
+865,Gabriel 865,Curitiba,63
+866,Gabriel 866,Fortaleza,73
+867,Eduardo 867,Recife,18
+868,Helena 868,Porto Alegre,66
+869,Bruno 869,Curitiba,54
+870,Juliana 870,São Paulo,36
+871,Ana 871,Fortaleza,61
+872,Bruno 872,Salvador,62
+873,Gabriel 873,Rio de Janeiro,70
+874,Fernanda 874,Curitiba,44
+875,Daniela 875,Recife,52
+876,Ana 876,Belo Horizonte,73
+877,Gabriel 877,São Paulo,19
+878,Juliana 878,Salvador,73
+879,Helena 879,Fortaleza,74
+880,Ana 880,Fortaleza,18
+881,Fernanda 881,São Paulo,29
+882,Bruno 882,Curitiba,42
+883,Fernanda 883,Rio de Janeiro,45
+884,Ana 884,Curitiba,37
+885,Igor 885,Porto Alegre,76
+886,Fernanda 886,São Paulo,27
+887,Daniela 887,Curitiba,57
+888,Fernanda 888,Rio de Janeiro,30
+889,Fernanda 889,Curitiba,43
+890,Helena 890,Porto Alegre,71
+891,Eduardo 891,Fortaleza,51
+892,Juliana 892,Curitiba,43
+893,Eduardo 893,São Paulo,66
+894,Bruno 894,Salvador,60
+895,Ana 895,São Paulo,60
+896,Carlos 896,São Paulo,45
+897,Helena 897,Belo Horizonte,74
+898,Gabriel 898,Curitiba,76
+899,Carlos 899,Recife,45
+900,Ana 900,Rio de Janeiro,75
+901,Fernanda 901,Recife,62
+902,Helena 902,São Paulo,18
+903,Juliana 903,Fortaleza,72
+904,Ana 904,Rio de Janeiro,41
+905,Fernanda 905,Porto Alegre,66
+906,Juliana 906,Curitiba,37
+907,Fernanda 907,Salvador,72
+908,Gabriel 908,Porto Alegre,68
+909,Eduardo 909,Fortaleza,47
+910,Helena 910,Porto Alegre,52
+911,Daniela 911,Fortaleza,38
+912,Fernanda 912,Rio de Janeiro,80
+913,Juliana 913,São Paulo,36
+914,Fernanda 914,Fortaleza,31
+915,Gabriel 915,Recife,36
+916,Carlos 916,São Paulo,48
+917,Daniela 917,Belo Horizonte,22
+918,Eduardo 918,Recife,22
+919,Juliana 919,Recife,22
+920,Helena 920,Belo Horizonte,23
+921,Daniela 921,Rio de Janeiro,41
+922,Fernanda 922,São Paulo,54
+923,Bruno 923,Porto Alegre,29
+924,Fernanda 924,Porto Alegre,31
+925,Bruno 925,Curitiba,54
+926,Gabriel 926,Fortaleza,47
+927,Carlos 927,Curitiba,63
+928,Bruno 928,Belo Horizonte,25
+929,Bruno 929,Belo Horizonte,69
+930,Ana 930,Salvador,25
+931,Juliana 931,Porto Alegre,48
+932,Helena 932,São Paulo,48
+933,Carlos 933,Porto Alegre,64
+934,Juliana 934,Curitiba,65
+935,Fernanda 935,Porto Alegre,73
+936,Daniela 936,Porto Alegre,44
+937,Carlos 937,São Paulo,21
+938,Daniela 938,Rio de Janeiro,43
+939,Ana 939,Fortaleza,52
+940,Carlos 940,Belo Horizonte,44
+941,Bruno 941,Porto Alegre,31
+942,Carlos 942,Belo Horizonte,34
+943,Helena 943,Porto Alegre,58
+944,Ana 944,Fortaleza,69
+945,Daniela 945,Curitiba,21
+946,Gabriel 946,São Paulo,54
+947,Carlos 947,Rio de Janeiro,33
+948,Igor 948,São Paulo,37
+949,Juliana 949,Salvador,58
+950,Carlos 950,Salvador,78
+951,Fernanda 951,Rio de Janeiro,60
+952,Ana 952,Porto Alegre,33
+953,Eduardo 953,Curitiba,42
+954,Carlos 954,Recife,39
+955,Bruno 955,Rio de Janeiro,33
+956,Eduardo 956,Fortaleza,72
+957,Ana 957,Rio de Janeiro,79
+958,Daniela 958,Salvador,20
+959,Juliana 959,Salvador,53
+960,Bruno 960,Curitiba,69
+961,Igor 961,Fortaleza,63
+962,Ana 962,Fortaleza,47
+963,Igor 963,Curitiba,74
+964,Daniela 964,Curitiba,58
+965,Bruno 965,Rio de Janeiro,48
+966,Fernanda 966,Porto Alegre,71
+967,Gabriel 967,Belo Horizonte,49
+968,Ana 968,Fortaleza,24
+969,Daniela 969,Curitiba,71
+970,Juliana 970,Recife,39
+971,Gabriel 971,Fortaleza,44
+972,Daniela 972,Salvador,32
+973,Bruno 973,Rio de Janeiro,43
+974,Igor 974,Curitiba,72
+975,Gabriel 975,Salvador,78
+976,Igor 976,Rio de Janeiro,51
+977,Ana 977,Belo Horizonte,36
+978,Gabriel 978,Salvador,47
+979,Juliana 979,Porto Alegre,20
+980,Fernanda 980,Belo Horizonte,22
+981,Gabriel 981,São Paulo,33
+982,Helena 982,Porto Alegre,46
+983,Bruno 983,Curitiba,24
+984,Igor 984,São Paulo,29
+985,Gabriel 985,Fortaleza,50
+986,Gabriel 986,Porto Alegre,57
+987,Gabriel 987,Salvador,25
+988,Gabriel 988,Curitiba,80
+989,Juliana 989,São Paulo,67
+990,Fernanda 990,Salvador,77
+991,Eduardo 991,Belo Horizonte,21
+992,Ana 992,Salvador,67
+993,Carlos 993,Fortaleza,47
+994,Daniela 994,São Paulo,68
+995,Bruno 995,Porto Alegre,54
+996,Juliana 996,Curitiba,43
+997,Fernanda 997,Curitiba,47
+998,Helena 998,Rio de Janeiro,23
+999,Daniela 999,Recife,68
+1000,Gabriel 1000,São Paulo,32
+1001,Carlos 1001,Salvador,72
+1002,Bruno 1002,Porto Alegre,19
+1003,Helena 1003,São Paulo,53
+1004,Carlos 1004,Curitiba,59
+1005,Eduardo 1005,Belo Horizonte,27
+1006,Juliana 1006,Salvador,73
+1007,Bruno 1007,Salvador,32
+1008,Gabriel 1008,Belo Horizonte,37
+1009,Helena 1009,Fortaleza,56
+1010,Bruno 1010,Salvador,69
+1011,Daniela 1011,Fortaleza,36
+1012,Bruno 1012,São Paulo,77
+1013,Igor 1013,Curitiba,44
+1014,Gabriel 1014,Recife,28
+1015,Daniela 1015,Rio de Janeiro,37
+1016,Bruno 1016,Porto Alegre,59
+1017,Juliana 1017,Salvador,24
+1018,Gabriel 1018,São Paulo,53
+1019,Ana 1019,Recife,51
+1020,Bruno 1020,Salvador,22
+1021,Helena 1021,Recife,45
+1022,Helena 1022,Recife,44
+1023,Gabriel 1023,Rio de Janeiro,62
+1024,Bruno 1024,Belo Horizonte,79
+1025,Helena 1025,São Paulo,32
+1026,Helena 1026,Salvador,48
+1027,Bruno 1027,Fortaleza,32
+1028,Igor 1028,Belo Horizonte,73
+1029,Carlos 1029,Recife,54
+1030,Ana 1030,Rio de Janeiro,26
+1031,Helena 1031,Curitiba,61
+1032,Eduardo 1032,Curitiba,74
+1033,Daniela 1033,Porto Alegre,47
+1034,Ana 1034,Porto Alegre,80
+1035,Eduardo 1035,Belo Horizonte,44
+1036,Daniela 1036,Rio de Janeiro,44
+1037,Daniela 1037,Rio de Janeiro,40
+1038,Ana 1038,Porto Alegre,37
+1039,Igor 1039,Curitiba,25
+1040,Igor 1040,Porto Alegre,56
+1041,Juliana 1041,Fortaleza,67
+1042,Igor 1042,Porto Alegre,24
+1043,Bruno 1043,Belo Horizonte,22
+1044,Fernanda 1044,Porto Alegre,22
+1045,Fernanda 1045,Porto Alegre,73
+1046,Gabriel 1046,São Paulo,29
+1047,Eduardo 1047,Belo Horizonte,42
+1048,Daniela 1048,Salvador,54
+1049,Helena 1049,Recife,32
+1050,Juliana 1050,Curitiba,27
+1051,Eduardo 1051,Fortaleza,35
+1052,Ana 1052,Porto Alegre,22
+1053,Fernanda 1053,Recife,49
+1054,Helena 1054,Belo Horizonte,30
+1055,Carlos 1055,Rio de Janeiro,50
+1056,Gabriel 1056,Belo Horizonte,67
+1057,Ana 1057,Salvador,53
+1058,Eduardo 1058,Fortaleza,34
+1059,Ana 1059,Recife,18
+1060,Ana 1060,Fortaleza,29
+1061,Fernanda 1061,Salvador,18
+1062,Eduardo 1062,Rio de Janeiro,80
+1063,Fernanda 1063,Salvador,38
+1064,Fernanda 1064,Curitiba,22
+1065,Juliana 1065,Salvador,50
+1066,Eduardo 1066,Fortaleza,26
+1067,Helena 1067,Belo Horizonte,76
+1068,Ana 1068,São Paulo,38
+1069,Eduardo 1069,Salvador,41
+1070,Helena 1070,Belo Horizonte,23
+1071,Bruno 1071,Curitiba,60
+1072,Helena 1072,Recife,70
+1073,Juliana 1073,Fortaleza,55
+1074,Igor 1074,São Paulo,48
+1075,Helena 1075,Rio de Janeiro,46
+1076,Daniela 1076,Recife,19
+1077,Helena 1077,Recife,52
+1078,Ana 1078,Curitiba,31
+1079,Carlos 1079,Porto Alegre,68
+1080,Gabriel 1080,Curitiba,54
+1081,Carlos 1081,Salvador,34
+1082,Daniela 1082,Belo Horizonte,40
+1083,Daniela 1083,Porto Alegre,24
+1084,Carlos 1084,Belo Horizonte,45
+1085,Daniela 1085,Rio de Janeiro,78
+1086,Helena 1086,Rio de Janeiro,45
+1087,Helena 1087,São Paulo,26
+1088,Daniela 1088,Porto Alegre,41
+1089,Eduardo 1089,Fortaleza,49
+1090,Daniela 1090,Salvador,28
+1091,Bruno 1091,Rio de Janeiro,19
+1092,Fernanda 1092,Fortaleza,39
+1093,Carlos 1093,Rio de Janeiro,72
+1094,Eduardo 1094,São Paulo,77
+1095,Igor 1095,Salvador,43
+1096,Ana 1096,São Paulo,38
+1097,Bruno 1097,Fortaleza,61
+1098,Fernanda 1098,Fortaleza,33
+1099,Bruno 1099,Curitiba,26
+1100,Gabriel 1100,Rio de Janeiro,19
+1101,Carlos 1101,Fortaleza,39
+1102,Ana 1102,Curitiba,51
+1103,Gabriel 1103,Fortaleza,62
+1104,Igor 1104,Salvador,22
+1105,Igor 1105,Belo Horizonte,55
+1106,Fernanda 1106,Fortaleza,78
+1107,Juliana 1107,Porto Alegre,29
+1108,Carlos 1108,Belo Horizonte,34
+1109,Helena 1109,Rio de Janeiro,71
+1110,Carlos 1110,Salvador,68
+1111,Juliana 1111,Recife,51
+1112,Gabriel 1112,Recife,29
+1113,Daniela 1113,Recife,41
+1114,Gabriel 1114,Porto Alegre,65
+1115,Helena 1115,Salvador,74
+1116,Fernanda 1116,Rio de Janeiro,39
+1117,Gabriel 1117,Recife,36
+1118,Fernanda 1118,Belo Horizonte,27
+1119,Helena 1119,Fortaleza,28
+1120,Eduardo 1120,Salvador,70
+1121,Carlos 1121,Fortaleza,30
+1122,Ana 1122,Belo Horizonte,67
+1123,Fernanda 1123,Rio de Janeiro,19
+1124,Gabriel 1124,Curitiba,74
+1125,Igor 1125,São Paulo,48
+1126,Bruno 1126,Porto Alegre,35
+1127,Gabriel 1127,São Paulo,32
+1128,Daniela 1128,Fortaleza,80
+1129,Daniela 1129,Rio de Janeiro,48
+1130,Daniela 1130,Curitiba,70
+1131,Igor 1131,Rio de Janeiro,60
+1132,Carlos 1132,São Paulo,48
+1133,Bruno 1133,Rio de Janeiro,20
+1134,Gabriel 1134,Curitiba,52
+1135,Igor 1135,Fortaleza,80
+1136,Gabriel 1136,Belo Horizonte,45
+1137,Bruno 1137,Curitiba,30
+1138,Gabriel 1138,Rio de Janeiro,46
+1139,Carlos 1139,Curitiba,28
+1140,Ana 1140,Curitiba,62
+1141,Gabriel 1141,Curitiba,38
+1142,Bruno 1142,Recife,23
+1143,Daniela 1143,Rio de Janeiro,35
+1144,Bruno 1144,Porto Alegre,57
+1145,Igor 1145,Curitiba,67
+1146,Helena 1146,Curitiba,40
+1147,Bruno 1147,Porto Alegre,54
+1148,Bruno 1148,Porto Alegre,74
+1149,Carlos 1149,Fortaleza,75
+1150,Helena 1150,Belo Horizonte,24
+1151,Juliana 1151,Porto Alegre,68
+1152,Carlos 1152,Porto Alegre,54
+1153,Eduardo 1153,Fortaleza,18
+1154,Ana 1154,Curitiba,47
+1155,Eduardo 1155,Salvador,27
+1156,Igor 1156,Fortaleza,67
+1157,Ana 1157,Recife,18
+1158,Eduardo 1158,Rio de Janeiro,18
+1159,Eduardo 1159,Salvador,47
+1160,Helena 1160,Porto Alegre,59
+1161,Daniela 1161,Curitiba,31
+1162,Juliana 1162,Recife,43
+1163,Daniela 1163,Salvador,77
+1164,Juliana 1164,Fortaleza,73
+1165,Juliana 1165,Curitiba,21
+1166,Juliana 1166,Salvador,64
+1167,Igor 1167,Fortaleza,46
+1168,Juliana 1168,Fortaleza,64
+1169,Eduardo 1169,Belo Horizonte,69
+1170,Helena 1170,São Paulo,79
+1171,Juliana 1171,São Paulo,20
+1172,Igor 1172,Belo Horizonte,25
+1173,Igor 1173,Salvador,45
+1174,Carlos 1174,Porto Alegre,34
+1175,Ana 1175,São Paulo,33
+1176,Daniela 1176,Fortaleza,19
+1177,Bruno 1177,Recife,69
+1178,Igor 1178,São Paulo,78
+1179,Fernanda 1179,Rio de Janeiro,39
+1180,Daniela 1180,Porto Alegre,26
+1181,Helena 1181,Recife,30
+1182,Fernanda 1182,Porto Alegre,20
+1183,Ana 1183,Fortaleza,43
+1184,Juliana 1184,Porto Alegre,41
+1185,Carlos 1185,Belo Horizonte,75
+1186,Juliana 1186,Fortaleza,56
+1187,Bruno 1187,Belo Horizonte,37
+1188,Juliana 1188,Fortaleza,65
+1189,Daniela 1189,Recife,49
+1190,Juliana 1190,Rio de Janeiro,74
+1191,Gabriel 1191,Belo Horizonte,36
+1192,Carlos 1192,Porto Alegre,72
+1193,Juliana 1193,Fortaleza,46
+1194,Daniela 1194,São Paulo,73
+1195,Carlos 1195,Fortaleza,72
+1196,Juliana 1196,Salvador,44
+1197,Carlos 1197,Curitiba,42
+1198,Eduardo 1198,Salvador,38
+1199,Igor 1199,Rio de Janeiro,29
+1200,Fernanda 1200,Belo Horizonte,36
+1201,Helena 1201,Salvador,33
+1202,Fernanda 1202,Recife,23
+1203,Helena 1203,Recife,44
+1204,Carlos 1204,Belo Horizonte,42
+1205,Daniela 1205,Porto Alegre,65
+1206,Helena 1206,Curitiba,39
+1207,Gabriel 1207,Belo Horizonte,64
+1208,Eduardo 1208,Porto Alegre,79
+1209,Bruno 1209,Rio de Janeiro,48
+1210,Bruno 1210,São Paulo,72
+1211,Bruno 1211,Salvador,75
+1212,Daniela 1212,Rio de Janeiro,80
+1213,Gabriel 1213,Porto Alegre,20
+1214,Bruno 1214,São Paulo,53
+1215,Carlos 1215,Fortaleza,30
+1216,Igor 1216,Belo Horizonte,62
+1217,Gabriel 1217,Rio de Janeiro,52
+1218,Ana 1218,São Paulo,36
+1219,Eduardo 1219,Recife,28
+1220,Juliana 1220,Belo Horizonte,37
+1221,Juliana 1221,Recife,20
+1222,Carlos 1222,Curitiba,19
+1223,Carlos 1223,São Paulo,29
+1224,Ana 1224,São Paulo,22
+1225,Daniela 1225,Fortaleza,79
+1226,Bruno 1226,Curitiba,62
+1227,Juliana 1227,Belo Horizonte,19
+1228,Eduardo 1228,Porto Alegre,39
+1229,Ana 1229,Belo Horizonte,72
+1230,Helena 1230,Curitiba,44
+1231,Ana 1231,São Paulo,26
+1232,Fernanda 1232,Recife,77
+1233,Helena 1233,Belo Horizonte,30
+1234,Ana 1234,Curitiba,23
+1235,Eduardo 1235,Belo Horizonte,69
+1236,Juliana 1236,Recife,32
+1237,Igor 1237,Fortaleza,33
+1238,Eduardo 1238,Rio de Janeiro,77
+1239,Eduardo 1239,Curitiba,23
+1240,Bruno 1240,Belo Horizonte,69
+1241,Fernanda 1241,Porto Alegre,60
+1242,Gabriel 1242,Salvador,72
+1243,Helena 1243,Porto Alegre,41
+1244,Bruno 1244,Belo Horizonte,63
+1245,Daniela 1245,Porto Alegre,58
+1246,Carlos 1246,Porto Alegre,20
+1247,Carlos 1247,Porto Alegre,63
+1248,Carlos 1248,Salvador,27
+1249,Ana 1249,Porto Alegre,61
+1250,Igor 1250,Fortaleza,78
+1251,Helena 1251,Curitiba,24
+1252,Bruno 1252,São Paulo,21
+1253,Carlos 1253,Rio de Janeiro,47
+1254,Helena 1254,Belo Horizonte,67
+1255,Bruno 1255,São Paulo,63
+1256,Carlos 1256,Fortaleza,25
+1257,Igor 1257,Salvador,26
+1258,Ana 1258,Recife,43
+1259,Carlos 1259,Belo Horizonte,43
+1260,Igor 1260,Belo Horizonte,77
+1261,Bruno 1261,Recife,74
+1262,Helena 1262,Fortaleza,80
+1263,Igor 1263,Fortaleza,44
+1264,Eduardo 1264,Fortaleza,64
+1265,Daniela 1265,Porto Alegre,73
+1266,Fernanda 1266,Porto Alegre,47
+1267,Ana 1267,Fortaleza,54
+1268,Bruno 1268,Fortaleza,73
+1269,Ana 1269,Porto Alegre,65
+1270,Eduardo 1270,Salvador,36
+1271,Juliana 1271,Rio de Janeiro,57
+1272,Bruno 1272,Curitiba,32
+1273,Igor 1273,Fortaleza,38
+1274,Daniela 1274,Curitiba,36
+1275,Gabriel 1275,Fortaleza,75
+1276,Igor 1276,Salvador,42
+1277,Helena 1277,Curitiba,65
+1278,Igor 1278,Belo Horizonte,20
+1279,Gabriel 1279,Belo Horizonte,52
+1280,Fernanda 1280,Recife,42
+1281,Carlos 1281,Rio de Janeiro,52
+1282,Bruno 1282,Curitiba,45
+1283,Helena 1283,Porto Alegre,20
+1284,Ana 1284,Fortaleza,71
+1285,Helena 1285,Recife,26
+1286,Bruno 1286,Belo Horizonte,39
+1287,Gabriel 1287,Salvador,34
+1288,Eduardo 1288,Rio de Janeiro,27
+1289,Helena 1289,Salvador,42
+1290,Igor 1290,Rio de Janeiro,80
+1291,Daniela 1291,São Paulo,78
+1292,Carlos 1292,Curitiba,62
+1293,Eduardo 1293,Porto Alegre,50
+1294,Fernanda 1294,São Paulo,52
+1295,Bruno 1295,Fortaleza,29
+1296,Eduardo 1296,Belo Horizonte,64
+1297,Gabriel 1297,Recife,67
+1298,Helena 1298,Curitiba,29
+1299,Helena 1299,Belo Horizonte,46
+1300,Helena 1300,Rio de Janeiro,24
+1301,Ana 1301,Recife,68
+1302,Carlos 1302,Salvador,28
+1303,Juliana 1303,Salvador,41
+1304,Bruno 1304,Porto Alegre,30
+1305,Bruno 1305,Recife,58
+1306,Helena 1306,Fortaleza,63
+1307,Eduardo 1307,Recife,28
+1308,Eduardo 1308,Fortaleza,37
+1309,Bruno 1309,Salvador,45
+1310,Bruno 1310,Curitiba,75
+1311,Ana 1311,Porto Alegre,68
+1312,Fernanda 1312,Fortaleza,36
+1313,Gabriel 1313,Rio de Janeiro,52
+1314,Fernanda 1314,São Paulo,25
+1315,Ana 1315,Recife,42
+1316,Helena 1316,Porto Alegre,75
+1317,Gabriel 1317,Recife,30
+1318,Ana 1318,Salvador,72
+1319,Bruno 1319,Recife,41
+1320,Carlos 1320,Recife,66
+1321,Fernanda 1321,Porto Alegre,65
+1322,Igor 1322,São Paulo,18
+1323,Daniela 1323,Rio de Janeiro,40
+1324,Bruno 1324,Recife,75
+1325,Eduardo 1325,Recife,18
+1326,Bruno 1326,Curitiba,18
+1327,Igor 1327,Curitiba,21
+1328,Helena 1328,Curitiba,52
+1329,Eduardo 1329,Belo Horizonte,45
+1330,Helena 1330,Recife,72
+1331,Igor 1331,Salvador,40
+1332,Igor 1332,Curitiba,50
+1333,Gabriel 1333,Rio de Janeiro,31
+1334,Carlos 1334,São Paulo,28
+1335,Daniela 1335,Curitiba,19
+1336,Gabriel 1336,Belo Horizonte,19
+1337,Ana 1337,Curitiba,42
+1338,Ana 1338,Salvador,48
+1339,Carlos 1339,Curitiba,50
+1340,Ana 1340,Fortaleza,45
+1341,Gabriel 1341,Salvador,60
+1342,Igor 1342,Salvador,25
+1343,Carlos 1343,São Paulo,73
+1344,Igor 1344,São Paulo,69
+1345,Helena 1345,Curitiba,36
+1346,Ana 1346,Curitiba,80
+1347,Igor 1347,Rio de Janeiro,75
+1348,Fernanda 1348,São Paulo,75
+1349,Bruno 1349,Salvador,59
+1350,Gabriel 1350,Fortaleza,36
+1351,Eduardo 1351,Curitiba,68
+1352,Gabriel 1352,São Paulo,21
+1353,Gabriel 1353,Porto Alegre,44
+1354,Gabriel 1354,Rio de Janeiro,44
+1355,Gabriel 1355,Salvador,79
+1356,Carlos 1356,Belo Horizonte,47
+1357,Gabriel 1357,Porto Alegre,20
+1358,Gabriel 1358,São Paulo,24
+1359,Eduardo 1359,Porto Alegre,43
+1360,Bruno 1360,Salvador,22
+1361,Ana 1361,Salvador,18
+1362,Fernanda 1362,Curitiba,25
+1363,Carlos 1363,São Paulo,29
+1364,Carlos 1364,São Paulo,60
+1365,Ana 1365,São Paulo,23
+1366,Helena 1366,Belo Horizonte,77
+1367,Igor 1367,Recife,76
+1368,Daniela 1368,São Paulo,38
+1369,Ana 1369,Rio de Janeiro,68
+1370,Eduardo 1370,Fortaleza,25
+1371,Igor 1371,Salvador,65
+1372,Bruno 1372,Curitiba,31
+1373,Juliana 1373,Porto Alegre,51
+1374,Eduardo 1374,Recife,68
+1375,Helena 1375,São Paulo,67
+1376,Carlos 1376,Recife,26
+1377,Juliana 1377,São Paulo,73
+1378,Gabriel 1378,Salvador,45
+1379,Fernanda 1379,Recife,38
+1380,Bruno 1380,Salvador,57
+1381,Helena 1381,Recife,31
+1382,Helena 1382,Porto Alegre,55
+1383,Gabriel 1383,Belo Horizonte,76
+1384,Fernanda 1384,Rio de Janeiro,43
+1385,Helena 1385,Fortaleza,25
+1386,Carlos 1386,Salvador,73
+1387,Carlos 1387,Belo Horizonte,36
+1388,Gabriel 1388,Belo Horizonte,30
+1389,Juliana 1389,Rio de Janeiro,37
+1390,Daniela 1390,Salvador,42
+1391,Helena 1391,Recife,37
+1392,Carlos 1392,Rio de Janeiro,62
+1393,Juliana 1393,Curitiba,30
+1394,Igor 1394,Porto Alegre,30
+1395,Gabriel 1395,Salvador,77
+1396,Ana 1396,Curitiba,58
+1397,Helena 1397,Porto Alegre,80
+1398,Igor 1398,Rio de Janeiro,48
+1399,Eduardo 1399,Belo Horizonte,64
+1400,Juliana 1400,Fortaleza,31
+1401,Igor 1401,Belo Horizonte,67
+1402,Eduardo 1402,Curitiba,80
+1403,Bruno 1403,Recife,53
+1404,Igor 1404,Curitiba,39
+1405,Juliana 1405,Porto Alegre,74
+1406,Gabriel 1406,Recife,62
+1407,Daniela 1407,Rio de Janeiro,20
+1408,Bruno 1408,Rio de Janeiro,74
+1409,Daniela 1409,Salvador,70
+1410,Daniela 1410,Fortaleza,70
+1411,Juliana 1411,Rio de Janeiro,49
+1412,Juliana 1412,Rio de Janeiro,75
+1413,Daniela 1413,Belo Horizonte,33
+1414,Bruno 1414,Salvador,25
+1415,Igor 1415,Rio de Janeiro,65
+1416,Eduardo 1416,Curitiba,79
+1417,Ana 1417,Salvador,39
+1418,Gabriel 1418,São Paulo,20
+1419,Bruno 1419,Fortaleza,57
+1420,Bruno 1420,Porto Alegre,30
+1421,Daniela 1421,Curitiba,49
+1422,Bruno 1422,Curitiba,80
+1423,Carlos 1423,Belo Horizonte,50
+1424,Igor 1424,Belo Horizonte,79
+1425,Carlos 1425,Recife,28
+1426,Juliana 1426,Salvador,26
+1427,Carlos 1427,Porto Alegre,45
+1428,Ana 1428,São Paulo,52
+1429,Ana 1429,Salvador,41
+1430,Juliana 1430,Recife,74
+1431,Carlos 1431,Salvador,61
+1432,Helena 1432,Porto Alegre,28
+1433,Juliana 1433,Recife,63
+1434,Carlos 1434,Salvador,28
+1435,Daniela 1435,Recife,58
+1436,Fernanda 1436,Curitiba,48
+1437,Bruno 1437,São Paulo,26
+1438,Fernanda 1438,Belo Horizonte,79
+1439,Fernanda 1439,Belo Horizonte,18
+1440,Gabriel 1440,Curitiba,47
+1441,Helena 1441,Recife,66
+1442,Bruno 1442,Fortaleza,20
+1443,Juliana 1443,Recife,32
+1444,Igor 1444,Fortaleza,24
+1445,Eduardo 1445,Fortaleza,38
+1446,Igor 1446,Recife,44
+1447,Igor 1447,Porto Alegre,26
+1448,Carlos 1448,São Paulo,25
+1449,Daniela 1449,Recife,23
+1450,Bruno 1450,Porto Alegre,20
+1451,Eduardo 1451,Belo Horizonte,21
+1452,Gabriel 1452,Fortaleza,72
+1453,Gabriel 1453,Rio de Janeiro,56
+1454,Ana 1454,Porto Alegre,70
+1455,Juliana 1455,Recife,62
+1456,Gabriel 1456,Salvador,24
+1457,Ana 1457,Fortaleza,58
+1458,Carlos 1458,Porto Alegre,52
+1459,Eduardo 1459,Recife,73
+1460,Daniela 1460,Salvador,74
+1461,Helena 1461,Fortaleza,25
+1462,Eduardo 1462,Curitiba,31
+1463,Ana 1463,São Paulo,77
+1464,Helena 1464,Salvador,59
+1465,Helena 1465,Rio de Janeiro,42
+1466,Helena 1466,Belo Horizonte,22
+1467,Daniela 1467,Curitiba,74
+1468,Carlos 1468,Belo Horizonte,30
+1469,Daniela 1469,Recife,57
+1470,Igor 1470,Fortaleza,80
+1471,Daniela 1471,Belo Horizonte,34
+1472,Daniela 1472,Rio de Janeiro,27
+1473,Ana 1473,São Paulo,71
+1474,Helena 1474,Recife,37
+1475,Igor 1475,Belo Horizonte,67
+1476,Helena 1476,Recife,67
+1477,Gabriel 1477,Porto Alegre,57
+1478,Ana 1478,São Paulo,18
+1479,Fernanda 1479,Belo Horizonte,75
+1480,Bruno 1480,Curitiba,30
+1481,Juliana 1481,Porto Alegre,37
+1482,Juliana 1482,Recife,64
+1483,Igor 1483,Belo Horizonte,30
+1484,Juliana 1484,Recife,22
+1485,Juliana 1485,Curitiba,44
+1486,Bruno 1486,Curitiba,20
+1487,Bruno 1487,São Paulo,77
+1488,Eduardo 1488,Belo Horizonte,33
+1489,Ana 1489,São Paulo,47
+1490,Eduardo 1490,Rio de Janeiro,62
+1491,Helena 1491,São Paulo,29
+1492,Bruno 1492,Recife,48
+1493,Juliana 1493,São Paulo,39
+1494,Gabriel 1494,Recife,39
+1495,Gabriel 1495,Belo Horizonte,45
+1496,Daniela 1496,São Paulo,57
+1497,Helena 1497,São Paulo,78
+1498,Daniela 1498,Salvador,52
+1499,Juliana 1499,Porto Alegre,63
+1500,Helena 1500,Rio de Janeiro,20
+1501,Juliana 1501,Recife,28
+1502,Fernanda 1502,Belo Horizonte,66
+1503,Eduardo 1503,Fortaleza,77
+1504,Fernanda 1504,Rio de Janeiro,32
+1505,Juliana 1505,Fortaleza,73
+1506,Igor 1506,Belo Horizonte,19
+1507,Helena 1507,São Paulo,34
+1508,Carlos 1508,São Paulo,25
+1509,Gabriel 1509,Salvador,19
+1510,Helena 1510,Recife,31
+1511,Helena 1511,Belo Horizonte,34
+1512,Igor 1512,Fortaleza,36
+1513,Igor 1513,Fortaleza,60
+1514,Carlos 1514,Rio de Janeiro,69
+1515,Bruno 1515,Belo Horizonte,39
+1516,Ana 1516,Salvador,56
+1517,Bruno 1517,Rio de Janeiro,57
+1518,Carlos 1518,Rio de Janeiro,18
+1519,Gabriel 1519,Curitiba,80
+1520,Daniela 1520,São Paulo,71
+1521,Eduardo 1521,Recife,53
+1522,Eduardo 1522,Porto Alegre,18
+1523,Juliana 1523,Fortaleza,38
+1524,Juliana 1524,Fortaleza,23
+1525,Daniela 1525,Curitiba,38
+1526,Daniela 1526,Curitiba,32
+1527,Daniela 1527,Salvador,43
+1528,Gabriel 1528,Recife,24
+1529,Juliana 1529,Fortaleza,42
+1530,Bruno 1530,Porto Alegre,40
+1531,Juliana 1531,Belo Horizonte,80
+1532,Carlos 1532,Recife,37
+1533,Carlos 1533,Porto Alegre,70
+1534,Gabriel 1534,Fortaleza,72
+1535,Ana 1535,Fortaleza,50
+1536,Ana 1536,Fortaleza,51
+1537,Carlos 1537,Curitiba,45
+1538,Bruno 1538,Belo Horizonte,56
+1539,Helena 1539,Porto Alegre,58
+1540,Juliana 1540,Belo Horizonte,64
+1541,Eduardo 1541,Porto Alegre,57
+1542,Juliana 1542,Curitiba,74
+1543,Ana 1543,Curitiba,23
+1544,Eduardo 1544,Porto Alegre,69
+1545,Carlos 1545,São Paulo,20
+1546,Igor 1546,Salvador,68
+1547,Daniela 1547,São Paulo,61
+1548,Carlos 1548,Salvador,39
+1549,Gabriel 1549,Porto Alegre,53
+1550,Ana 1550,Curitiba,63
+1551,Ana 1551,São Paulo,43
+1552,Daniela 1552,São Paulo,35
+1553,Eduardo 1553,Porto Alegre,66
+1554,Ana 1554,Rio de Janeiro,54
+1555,Helena 1555,Porto Alegre,71
+1556,Carlos 1556,Belo Horizonte,32
+1557,Eduardo 1557,Rio de Janeiro,50
+1558,Carlos 1558,Fortaleza,20
+1559,Igor 1559,Belo Horizonte,18
+1560,Daniela 1560,Recife,62
+1561,Carlos 1561,São Paulo,71
+1562,Gabriel 1562,Fortaleza,28
+1563,Gabriel 1563,Fortaleza,30
+1564,Ana 1564,Belo Horizonte,41
+1565,Helena 1565,Belo Horizonte,39
+1566,Bruno 1566,Curitiba,37
+1567,Eduardo 1567,São Paulo,41
+1568,Fernanda 1568,Recife,22
+1569,Eduardo 1569,Rio de Janeiro,42
+1570,Fernanda 1570,Salvador,80
+1571,Ana 1571,Fortaleza,44
+1572,Fernanda 1572,Fortaleza,41
+1573,Carlos 1573,Belo Horizonte,54
+1574,Carlos 1574,Rio de Janeiro,46
+1575,Igor 1575,Porto Alegre,25
+1576,Juliana 1576,Salvador,39
+1577,Eduardo 1577,Curitiba,76
+1578,Gabriel 1578,Rio de Janeiro,38
+1579,Daniela 1579,Salvador,37
+1580,Gabriel 1580,Belo Horizonte,67
+1581,Helena 1581,Salvador,33
+1582,Gabriel 1582,São Paulo,52
+1583,Helena 1583,Belo Horizonte,46
+1584,Ana 1584,Recife,78
+1585,Ana 1585,Belo Horizonte,31
+1586,Carlos 1586,Rio de Janeiro,38
+1587,Helena 1587,Fortaleza,38
+1588,Fernanda 1588,Rio de Janeiro,68
+1589,Ana 1589,Rio de Janeiro,48
+1590,Daniela 1590,Porto Alegre,27
+1591,Gabriel 1591,Fortaleza,42
+1592,Carlos 1592,São Paulo,76
+1593,Igor 1593,São Paulo,72
+1594,Igor 1594,Salvador,63
+1595,Carlos 1595,Salvador,60
+1596,Helena 1596,Porto Alegre,61
+1597,Helena 1597,Fortaleza,36
+1598,Juliana 1598,Porto Alegre,78
+1599,Carlos 1599,São Paulo,26
+1600,Juliana 1600,Fortaleza,60
+1601,Igor 1601,Salvador,23
+1602,Helena 1602,Salvador,47
+1603,Juliana 1603,Belo Horizonte,49
+1604,Bruno 1604,Porto Alegre,42
+1605,Ana 1605,Recife,40
+1606,Eduardo 1606,Porto Alegre,71
+1607,Bruno 1607,Fortaleza,70
+1608,Gabriel 1608,Recife,47
+1609,Eduardo 1609,Fortaleza,31
+1610,Daniela 1610,Fortaleza,18
+1611,Daniela 1611,Belo Horizonte,70
+1612,Eduardo 1612,Belo Horizonte,48
+1613,Juliana 1613,Fortaleza,80
+1614,Daniela 1614,Salvador,40
+1615,Fernanda 1615,Salvador,40
+1616,Daniela 1616,Porto Alegre,40
+1617,Fernanda 1617,Fortaleza,45
+1618,Fernanda 1618,Fortaleza,39
+1619,Igor 1619,Porto Alegre,32
+1620,Eduardo 1620,Salvador,63
+1621,Helena 1621,Recife,21
+1622,Gabriel 1622,Fortaleza,56
+1623,Bruno 1623,Fortaleza,42
+1624,Carlos 1624,Porto Alegre,29
+1625,Ana 1625,Salvador,33
+1626,Igor 1626,Porto Alegre,18
+1627,Carlos 1627,Salvador,42
+1628,Igor 1628,Porto Alegre,40
+1629,Igor 1629,Curitiba,55
+1630,Helena 1630,Curitiba,67
+1631,Carlos 1631,Porto Alegre,77
+1632,Gabriel 1632,Fortaleza,73
+1633,Igor 1633,Rio de Janeiro,46
+1634,Daniela 1634,Curitiba,25
+1635,Igor 1635,São Paulo,38
+1636,Eduardo 1636,Curitiba,30
+1637,Juliana 1637,Recife,31
+1638,Daniela 1638,Rio de Janeiro,71
+1639,Eduardo 1639,São Paulo,57
+1640,Ana 1640,Recife,45
+1641,Ana 1641,Curitiba,30
+1642,Bruno 1642,Recife,80
+1643,Daniela 1643,Belo Horizonte,76
+1644,Daniela 1644,Porto Alegre,47
+1645,Daniela 1645,Fortaleza,62
+1646,Gabriel 1646,Fortaleza,28
+1647,Bruno 1647,Rio de Janeiro,25
+1648,Daniela 1648,Salvador,29
+1649,Fernanda 1649,Rio de Janeiro,23
+1650,Igor 1650,Recife,64
+1651,Gabriel 1651,Belo Horizonte,53
+1652,Gabriel 1652,Belo Horizonte,21
+1653,Igor 1653,Belo Horizonte,47
+1654,Daniela 1654,Belo Horizonte,75
+1655,Gabriel 1655,Salvador,31
+1656,Eduardo 1656,Rio de Janeiro,38
+1657,Juliana 1657,Rio de Janeiro,28
+1658,Ana 1658,Belo Horizonte,49
+1659,Fernanda 1659,Curitiba,67
+1660,Igor 1660,São Paulo,41
+1661,Eduardo 1661,Fortaleza,26
+1662,Juliana 1662,Rio de Janeiro,31
+1663,Helena 1663,Recife,74
+1664,Ana 1664,São Paulo,66
+1665,Fernanda 1665,Porto Alegre,22
+1666,Juliana 1666,Belo Horizonte,65
+1667,Eduardo 1667,Belo Horizonte,51
+1668,Carlos 1668,Fortaleza,46
+1669,Igor 1669,Belo Horizonte,62
+1670,Igor 1670,São Paulo,33
+1671,Carlos 1671,Fortaleza,65
+1672,Ana 1672,Curitiba,30
+1673,Fernanda 1673,Fortaleza,19
+1674,Gabriel 1674,Curitiba,40
+1675,Ana 1675,Belo Horizonte,42
+1676,Helena 1676,Belo Horizonte,27
+1677,Igor 1677,Rio de Janeiro,62
+1678,Gabriel 1678,Belo Horizonte,80
+1679,Carlos 1679,Belo Horizonte,64
+1680,Daniela 1680,Recife,68
+1681,Carlos 1681,São Paulo,56
+1682,Igor 1682,São Paulo,64
+1683,Daniela 1683,Rio de Janeiro,50
+1684,Ana 1684,Rio de Janeiro,22
+1685,Eduardo 1685,São Paulo,46
+1686,Daniela 1686,Salvador,61
+1687,Igor 1687,Belo Horizonte,50
+1688,Eduardo 1688,Salvador,65
+1689,Juliana 1689,Rio de Janeiro,64
+1690,Helena 1690,Belo Horizonte,59
+1691,Igor 1691,Salvador,46
+1692,Igor 1692,Curitiba,54
+1693,Eduardo 1693,Salvador,80
+1694,Gabriel 1694,Salvador,72
+1695,Juliana 1695,Fortaleza,45
+1696,Helena 1696,Fortaleza,75
+1697,Eduardo 1697,Curitiba,58
+1698,Eduardo 1698,Recife,32
+1699,Bruno 1699,Curitiba,58
+1700,Bruno 1700,Salvador,51
+1701,Helena 1701,Recife,79
+1702,Fernanda 1702,Salvador,79
+1703,Gabriel 1703,Salvador,64
+1704,Ana 1704,Recife,34
+1705,Fernanda 1705,Belo Horizonte,48
+1706,Carlos 1706,Rio de Janeiro,24
+1707,Carlos 1707,Fortaleza,22
+1708,Igor 1708,Curitiba,37
+1709,Ana 1709,Rio de Janeiro,57
+1710,Juliana 1710,São Paulo,25
+1711,Ana 1711,Fortaleza,72
+1712,Ana 1712,Belo Horizonte,40
+1713,Carlos 1713,São Paulo,20
+1714,Fernanda 1714,Rio de Janeiro,40
+1715,Fernanda 1715,Recife,71
+1716,Fernanda 1716,Fortaleza,60
+1717,Bruno 1717,São Paulo,36
+1718,Ana 1718,Belo Horizonte,62
+1719,Gabriel 1719,São Paulo,29
+1720,Fernanda 1720,Fortaleza,36
+1721,Carlos 1721,Fortaleza,52
+1722,Carlos 1722,Curitiba,49
+1723,Daniela 1723,Fortaleza,69
+1724,Igor 1724,Salvador,59
+1725,Juliana 1725,Curitiba,19
+1726,Bruno 1726,São Paulo,55
+1727,Eduardo 1727,Rio de Janeiro,38
+1728,Igor 1728,Belo Horizonte,52
+1729,Eduardo 1729,Belo Horizonte,39
+1730,Daniela 1730,Recife,70
+1731,Juliana 1731,São Paulo,20
+1732,Igor 1732,Recife,52
+1733,Helena 1733,Rio de Janeiro,19
+1734,Eduardo 1734,Rio de Janeiro,22
+1735,Carlos 1735,Recife,74
+1736,Helena 1736,Belo Horizonte,66
+1737,Ana 1737,Salvador,19
+1738,Juliana 1738,São Paulo,58
+1739,Bruno 1739,Rio de Janeiro,51
+1740,Ana 1740,Curitiba,62
+1741,Daniela 1741,Belo Horizonte,61
+1742,Daniela 1742,Salvador,21
+1743,Gabriel 1743,Fortaleza,77
+1744,Fernanda 1744,Salvador,57
+1745,Carlos 1745,São Paulo,42
+1746,Ana 1746,Fortaleza,80
+1747,Juliana 1747,Curitiba,44
+1748,Ana 1748,Porto Alegre,21
+1749,Eduardo 1749,São Paulo,70
+1750,Ana 1750,Salvador,79
+1751,Gabriel 1751,Salvador,66
+1752,Eduardo 1752,Rio de Janeiro,43
+1753,Eduardo 1753,Curitiba,73
+1754,Daniela 1754,Salvador,41
+1755,Carlos 1755,São Paulo,79
+1756,Carlos 1756,Fortaleza,45
+1757,Bruno 1757,São Paulo,55
+1758,Eduardo 1758,Porto Alegre,28
+1759,Juliana 1759,Rio de Janeiro,57
+1760,Helena 1760,Salvador,72
+1761,Carlos 1761,Fortaleza,48
+1762,Ana 1762,Recife,53
+1763,Igor 1763,Porto Alegre,48
+1764,Helena 1764,Belo Horizonte,69
+1765,Helena 1765,Curitiba,23
+1766,Helena 1766,Porto Alegre,23
+1767,Fernanda 1767,Fortaleza,58
+1768,Igor 1768,Recife,40
+1769,Helena 1769,Rio de Janeiro,38
+1770,Juliana 1770,Belo Horizonte,76
+1771,Fernanda 1771,Belo Horizonte,30
+1772,Gabriel 1772,Fortaleza,34
+1773,Fernanda 1773,Curitiba,54
+1774,Helena 1774,Belo Horizonte,25
+1775,Gabriel 1775,Porto Alegre,40
+1776,Carlos 1776,Salvador,62
+1777,Helena 1777,Recife,78
+1778,Eduardo 1778,Belo Horizonte,53
+1779,Igor 1779,Recife,33
+1780,Gabriel 1780,Rio de Janeiro,19
+1781,Ana 1781,Belo Horizonte,64
+1782,Igor 1782,São Paulo,51
+1783,Daniela 1783,Salvador,57
+1784,Bruno 1784,Curitiba,52
+1785,Juliana 1785,Salvador,65
+1786,Carlos 1786,Porto Alegre,18
+1787,Daniela 1787,São Paulo,19
+1788,Daniela 1788,Fortaleza,57
+1789,Juliana 1789,Belo Horizonte,54
+1790,Eduardo 1790,Porto Alegre,49
+1791,Carlos 1791,Fortaleza,67
+1792,Igor 1792,Porto Alegre,50
+1793,Eduardo 1793,Recife,21
+1794,Eduardo 1794,São Paulo,76
+1795,Fernanda 1795,Rio de Janeiro,34
+1796,Fernanda 1796,Recife,78
+1797,Eduardo 1797,Recife,46
+1798,Bruno 1798,Salvador,55
+1799,Eduardo 1799,Fortaleza,18
+1800,Carlos 1800,Fortaleza,73
+1801,Bruno 1801,Salvador,54
+1802,Juliana 1802,Rio de Janeiro,47
+1803,Helena 1803,Salvador,43
+1804,Fernanda 1804,Belo Horizonte,80
+1805,Fernanda 1805,São Paulo,36
+1806,Bruno 1806,Rio de Janeiro,78
+1807,Ana 1807,Salvador,36
+1808,Fernanda 1808,Curitiba,27
+1809,Bruno 1809,Belo Horizonte,62
+1810,Eduardo 1810,Rio de Janeiro,75
+1811,Juliana 1811,Recife,59
+1812,Daniela 1812,Fortaleza,34
+1813,Eduardo 1813,Salvador,43
+1814,Helena 1814,Fortaleza,45
+1815,Ana 1815,São Paulo,58
+1816,Juliana 1816,Belo Horizonte,25
+1817,Carlos 1817,Porto Alegre,73
+1818,Daniela 1818,Salvador,43
+1819,Juliana 1819,Belo Horizonte,41
+1820,Fernanda 1820,Rio de Janeiro,58
+1821,Bruno 1821,Curitiba,77
+1822,Gabriel 1822,Porto Alegre,32
+1823,Daniela 1823,Curitiba,68
+1824,Gabriel 1824,Fortaleza,44
+1825,Carlos 1825,Rio de Janeiro,57
+1826,Eduardo 1826,Porto Alegre,26
+1827,Gabriel 1827,Curitiba,33
+1828,Bruno 1828,Curitiba,35
+1829,Gabriel 1829,Belo Horizonte,33
+1830,Juliana 1830,Porto Alegre,48
+1831,Juliana 1831,Recife,31
+1832,Igor 1832,Curitiba,24
+1833,Gabriel 1833,Belo Horizonte,24
+1834,Bruno 1834,Recife,80
+1835,Ana 1835,São Paulo,55
+1836,Fernanda 1836,Salvador,56
+1837,Daniela 1837,São Paulo,22
+1838,Helena 1838,Recife,63
+1839,Fernanda 1839,Recife,33
+1840,Helena 1840,São Paulo,20
+1841,Bruno 1841,Salvador,33
+1842,Daniela 1842,Fortaleza,71
+1843,Bruno 1843,Fortaleza,68
+1844,Bruno 1844,Porto Alegre,58
+1845,Juliana 1845,Fortaleza,39
+1846,Eduardo 1846,Fortaleza,22
+1847,Carlos 1847,Curitiba,52
+1848,Daniela 1848,Curitiba,51
+1849,Carlos 1849,Porto Alegre,50
+1850,Carlos 1850,Fortaleza,43
+1851,Bruno 1851,Porto Alegre,51
+1852,Carlos 1852,Porto Alegre,71
+1853,Juliana 1853,São Paulo,48
+1854,Helena 1854,São Paulo,46
+1855,Daniela 1855,Salvador,36
+1856,Fernanda 1856,São Paulo,77
+1857,Carlos 1857,Recife,70
+1858,Carlos 1858,Rio de Janeiro,68
+1859,Helena 1859,Rio de Janeiro,44
+1860,Ana 1860,Belo Horizonte,69
+1861,Carlos 1861,Recife,48
+1862,Helena 1862,Curitiba,62
+1863,Daniela 1863,Fortaleza,69
+1864,Carlos 1864,São Paulo,19
+1865,Juliana 1865,São Paulo,21
+1866,Carlos 1866,Curitiba,75
+1867,Helena 1867,Salvador,54
+1868,Daniela 1868,Salvador,54
+1869,Daniela 1869,Belo Horizonte,19
+1870,Bruno 1870,Salvador,29
+1871,Eduardo 1871,Curitiba,61
+1872,Eduardo 1872,Fortaleza,65
+1873,Gabriel 1873,Recife,70
+1874,Ana 1874,Fortaleza,63
+1875,Igor 1875,Salvador,36
+1876,Fernanda 1876,Porto Alegre,51
+1877,Igor 1877,Curitiba,48
+1878,Fernanda 1878,Fortaleza,80
+1879,Helena 1879,Curitiba,29
+1880,Ana 1880,São Paulo,35
+1881,Daniela 1881,Fortaleza,22
+1882,Fernanda 1882,Belo Horizonte,63
+1883,Eduardo 1883,Porto Alegre,42
+1884,Igor 1884,Recife,27
+1885,Bruno 1885,São Paulo,52
+1886,Fernanda 1886,Fortaleza,75
+1887,Helena 1887,São Paulo,45
+1888,Juliana 1888,Recife,74
+1889,Carlos 1889,São Paulo,80
+1890,Juliana 1890,Belo Horizonte,38
+1891,Juliana 1891,Porto Alegre,29
+1892,Carlos 1892,Recife,37
+1893,Juliana 1893,Rio de Janeiro,56
+1894,Ana 1894,Curitiba,20
+1895,Helena 1895,Rio de Janeiro,69
+1896,Gabriel 1896,Belo Horizonte,30
+1897,Ana 1897,Salvador,58
+1898,Daniela 1898,São Paulo,56
+1899,Igor 1899,São Paulo,58
+1900,Juliana 1900,Recife,69
+1901,Ana 1901,Porto Alegre,35
+1902,Carlos 1902,São Paulo,37
+1903,Ana 1903,Recife,22
+1904,Helena 1904,Rio de Janeiro,73
+1905,Helena 1905,Recife,66
+1906,Carlos 1906,Salvador,35
+1907,Ana 1907,São Paulo,58
+1908,Helena 1908,São Paulo,78
+1909,Helena 1909,Porto Alegre,79
+1910,Ana 1910,Curitiba,62
+1911,Daniela 1911,Belo Horizonte,56
+1912,Ana 1912,Fortaleza,76
+1913,Gabriel 1913,São Paulo,58
+1914,Bruno 1914,Recife,57
+1915,Eduardo 1915,Recife,51
+1916,Eduardo 1916,Fortaleza,32
+1917,Igor 1917,Porto Alegre,28
+1918,Ana 1918,Recife,63
+1919,Fernanda 1919,Salvador,46
+1920,Igor 1920,Salvador,57
+1921,Helena 1921,Recife,29
+1922,Ana 1922,Fortaleza,51
+1923,Bruno 1923,Belo Horizonte,23
+1924,Juliana 1924,Rio de Janeiro,31
+1925,Gabriel 1925,Recife,46
+1926,Igor 1926,Curitiba,55
+1927,Bruno 1927,Belo Horizonte,49
+1928,Igor 1928,São Paulo,75
+1929,Juliana 1929,Salvador,42
+1930,Eduardo 1930,Fortaleza,71
+1931,Fernanda 1931,Belo Horizonte,39
+1932,Eduardo 1932,São Paulo,78
+1933,Gabriel 1933,Salvador,24
+1934,Gabriel 1934,São Paulo,66
+1935,Carlos 1935,Recife,80
+1936,Daniela 1936,Recife,65
+1937,Eduardo 1937,Porto Alegre,45
+1938,Ana 1938,Salvador,47
+1939,Fernanda 1939,Salvador,60
+1940,Daniela 1940,Rio de Janeiro,48
+1941,Eduardo 1941,São Paulo,61
+1942,Helena 1942,Salvador,76
+1943,Helena 1943,Recife,70
+1944,Helena 1944,São Paulo,19
+1945,Ana 1945,Porto Alegre,39
+1946,Eduardo 1946,Rio de Janeiro,47
+1947,Eduardo 1947,Salvador,21
+1948,Carlos 1948,Curitiba,51
+1949,Fernanda 1949,Belo Horizonte,69
+1950,Bruno 1950,Recife,46
+1951,Bruno 1951,Curitiba,80
+1952,Igor 1952,Rio de Janeiro,19
+1953,Helena 1953,São Paulo,60
+1954,Ana 1954,Rio de Janeiro,22
+1955,Carlos 1955,Salvador,56
+1956,Helena 1956,Porto Alegre,25
+1957,Helena 1957,Fortaleza,40
+1958,Fernanda 1958,Porto Alegre,34
+1959,Juliana 1959,Porto Alegre,33
+1960,Bruno 1960,Curitiba,46
+1961,Igor 1961,Porto Alegre,22
+1962,Carlos 1962,Porto Alegre,54
+1963,Bruno 1963,Belo Horizonte,78
+1964,Ana 1964,Curitiba,75
+1965,Eduardo 1965,Rio de Janeiro,23
+1966,Bruno 1966,São Paulo,18
+1967,Carlos 1967,Curitiba,78
+1968,Igor 1968,Curitiba,62
+1969,Helena 1969,Rio de Janeiro,60
+1970,Carlos 1970,Fortaleza,38
+1971,Ana 1971,Porto Alegre,77
+1972,Helena 1972,Fortaleza,74
+1973,Carlos 1973,São Paulo,77
+1974,Ana 1974,São Paulo,57
+1975,Fernanda 1975,Recife,77
+1976,Fernanda 1976,Fortaleza,46
+1977,Bruno 1977,Salvador,32
+1978,Eduardo 1978,Salvador,27
+1979,Fernanda 1979,Recife,43
+1980,Fernanda 1980,Curitiba,75
+1981,Juliana 1981,Curitiba,70
+1982,Helena 1982,São Paulo,54
+1983,Igor 1983,Salvador,67
+1984,Gabriel 1984,Salvador,56
+1985,Eduardo 1985,Curitiba,80
+1986,Daniela 1986,Salvador,56
+1987,Eduardo 1987,Salvador,29
+1988,Eduardo 1988,Belo Horizonte,60
+1989,Fernanda 1989,Belo Horizonte,72
+1990,Carlos 1990,Salvador,18
+1991,Igor 1991,São Paulo,74
+1992,Helena 1992,Curitiba,74
+1993,Ana 1993,Fortaleza,20
+1994,Fernanda 1994,Recife,50
+1995,Igor 1995,Belo Horizonte,55
+1996,Daniela 1996,Rio de Janeiro,33
+1997,Carlos 1997,São Paulo,37
+1998,Gabriel 1998,Recife,54
+1999,Carlos 1999,Rio de Janeiro,71
+2000,Carlos 2000,São Paulo,49
+2001,Helena 2001,Belo Horizonte,24
+2002,Eduardo 2002,Recife,23
+2003,Igor 2003,Rio de Janeiro,62
+2004,Daniela 2004,Curitiba,57
+2005,Ana 2005,Rio de Janeiro,31
+2006,Carlos 2006,Rio de Janeiro,30
+2007,Carlos 2007,Belo Horizonte,69
+2008,Daniela 2008,Belo Horizonte,25
+2009,Ana 2009,Belo Horizonte,67
+2010,Helena 2010,Rio de Janeiro,59
+2011,Helena 2011,Salvador,37
+2012,Eduardo 2012,São Paulo,29
+2013,Ana 2013,Belo Horizonte,47
+2014,Bruno 2014,Recife,35
+2015,Carlos 2015,Fortaleza,66
+2016,Daniela 2016,Recife,71
+2017,Daniela 2017,São Paulo,22
+2018,Igor 2018,Recife,55
+2019,Ana 2019,Fortaleza,58
+2020,Ana 2020,Recife,32
+2021,Ana 2021,Belo Horizonte,55
+2022,Juliana 2022,Salvador,66
+2023,Bruno 2023,Belo Horizonte,69
+2024,Fernanda 2024,São Paulo,33
+2025,Gabriel 2025,Belo Horizonte,76
+2026,Helena 2026,Recife,69
+2027,Ana 2027,Belo Horizonte,39
+2028,Daniela 2028,Belo Horizonte,67
+2029,Daniela 2029,Recife,37
+2030,Carlos 2030,Curitiba,46
+2031,Carlos 2031,Porto Alegre,49
+2032,Helena 2032,Rio de Janeiro,41
+2033,Daniela 2033,Curitiba,28
+2034,Bruno 2034,Porto Alegre,80
+2035,Gabriel 2035,Fortaleza,47
+2036,Carlos 2036,Porto Alegre,60
+2037,Gabriel 2037,Belo Horizonte,62
+2038,Fernanda 2038,Belo Horizonte,42
+2039,Ana 2039,Salvador,23
+2040,Gabriel 2040,Recife,38
+2041,Ana 2041,Salvador,42
+2042,Daniela 2042,Belo Horizonte,65
+2043,Eduardo 2043,Curitiba,49
+2044,Gabriel 2044,Salvador,32
+2045,Fernanda 2045,Salvador,24
+2046,Igor 2046,Fortaleza,25
+2047,Daniela 2047,Fortaleza,52
+2048,Eduardo 2048,Belo Horizonte,33
+2049,Eduardo 2049,São Paulo,79
+2050,Helena 2050,São Paulo,61
+2051,Helena 2051,Rio de Janeiro,69
+2052,Bruno 2052,Porto Alegre,70
+2053,Gabriel 2053,Belo Horizonte,74
+2054,Eduardo 2054,Salvador,56
+2055,Fernanda 2055,Curitiba,66
+2056,Fernanda 2056,São Paulo,27
+2057,Gabriel 2057,Rio de Janeiro,68
+2058,Fernanda 2058,Recife,21
+2059,Daniela 2059,São Paulo,39
+2060,Helena 2060,Rio de Janeiro,47
+2061,Bruno 2061,Fortaleza,43
+2062,Helena 2062,Recife,44
+2063,Carlos 2063,Fortaleza,55
+2064,Helena 2064,Recife,63
+2065,Bruno 2065,Porto Alegre,51
+2066,Eduardo 2066,Fortaleza,38
+2067,Helena 2067,Recife,24
+2068,Bruno 2068,Curitiba,40
+2069,Ana 2069,Curitiba,24
+2070,Igor 2070,Fortaleza,74
+2071,Helena 2071,Recife,60
+2072,Helena 2072,Belo Horizonte,56
+2073,Eduardo 2073,Recife,72
+2074,Bruno 2074,Rio de Janeiro,48
+2075,Carlos 2075,Recife,71
+2076,Ana 2076,São Paulo,39
+2077,Eduardo 2077,Belo Horizonte,75
+2078,Juliana 2078,Salvador,70
+2079,Gabriel 2079,Porto Alegre,50
+2080,Carlos 2080,Porto Alegre,66
+2081,Fernanda 2081,Curitiba,59
+2082,Fernanda 2082,Recife,23
+2083,Igor 2083,Rio de Janeiro,24
+2084,Helena 2084,Belo Horizonte,40
+2085,Eduardo 2085,Belo Horizonte,76
+2086,Helena 2086,Recife,41
+2087,Igor 2087,Salvador,66
+2088,Juliana 2088,São Paulo,43
+2089,Bruno 2089,São Paulo,23
+2090,Carlos 2090,Rio de Janeiro,22
+2091,Bruno 2091,São Paulo,19
+2092,Gabriel 2092,Salvador,39
+2093,Fernanda 2093,Belo Horizonte,80
+2094,Carlos 2094,Rio de Janeiro,48
+2095,Eduardo 2095,Rio de Janeiro,29
+2096,Juliana 2096,Salvador,57
+2097,Daniela 2097,Fortaleza,68
+2098,Juliana 2098,Porto Alegre,22
+2099,Igor 2099,Fortaleza,50
+2100,Gabriel 2100,Recife,62
+2101,Juliana 2101,Recife,72
+2102,Bruno 2102,Fortaleza,53
+2103,Ana 2103,Curitiba,24
+2104,Fernanda 2104,Belo Horizonte,29
+2105,Ana 2105,Fortaleza,73
+2106,Juliana 2106,Belo Horizonte,57
+2107,Helena 2107,São Paulo,21
+2108,Eduardo 2108,Curitiba,69
+2109,Gabriel 2109,Recife,75
+2110,Igor 2110,Recife,23
+2111,Igor 2111,Belo Horizonte,57
+2112,Helena 2112,Salvador,60
+2113,Eduardo 2113,Recife,28
+2114,Daniela 2114,Rio de Janeiro,77
+2115,Helena 2115,Rio de Janeiro,72
+2116,Eduardo 2116,Salvador,46
+2117,Ana 2117,Rio de Janeiro,60
+2118,Fernanda 2118,Recife,35
+2119,Bruno 2119,Fortaleza,70
+2120,Carlos 2120,Recife,47
+2121,Daniela 2121,Belo Horizonte,38
+2122,Fernanda 2122,São Paulo,37
+2123,Gabriel 2123,Curitiba,70
+2124,Igor 2124,Recife,43
+2125,Fernanda 2125,Rio de Janeiro,77
+2126,Igor 2126,Curitiba,68
+2127,Igor 2127,Recife,45
+2128,Helena 2128,Salvador,62
+2129,Fernanda 2129,Porto Alegre,57
+2130,Carlos 2130,São Paulo,65
+2131,Bruno 2131,Recife,59
+2132,Carlos 2132,Rio de Janeiro,77
+2133,Daniela 2133,Salvador,63
+2134,Igor 2134,Salvador,59
+2135,Helena 2135,Porto Alegre,80
+2136,Gabriel 2136,Recife,74
+2137,Juliana 2137,Porto Alegre,77
+2138,Carlos 2138,São Paulo,72
+2139,Fernanda 2139,Curitiba,62
+2140,Fernanda 2140,Salvador,57
+2141,Ana 2141,Curitiba,25
+2142,Juliana 2142,Belo Horizonte,77
+2143,Carlos 2143,Curitiba,55
+2144,Helena 2144,São Paulo,42
+2145,Gabriel 2145,Rio de Janeiro,58
+2146,Gabriel 2146,Curitiba,63
+2147,Fernanda 2147,Fortaleza,35
+2148,Carlos 2148,Fortaleza,77
+2149,Eduardo 2149,Rio de Janeiro,57
+2150,Daniela 2150,Salvador,40
+2151,Helena 2151,Belo Horizonte,66
+2152,Bruno 2152,Porto Alegre,49
+2153,Bruno 2153,Curitiba,61
+2154,Juliana 2154,Porto Alegre,52
+2155,Daniela 2155,Curitiba,72
+2156,Eduardo 2156,Rio de Janeiro,23
+2157,Bruno 2157,São Paulo,52
+2158,Carlos 2158,Rio de Janeiro,77
+2159,Bruno 2159,Recife,56
+2160,Fernanda 2160,Recife,28
+2161,Carlos 2161,Salvador,57
+2162,Juliana 2162,São Paulo,19
+2163,Carlos 2163,Recife,70
+2164,Fernanda 2164,Curitiba,58
+2165,Eduardo 2165,Curitiba,73
+2166,Igor 2166,Fortaleza,70
+2167,Daniela 2167,Belo Horizonte,64
+2168,Bruno 2168,Curitiba,30
+2169,Fernanda 2169,Rio de Janeiro,78
+2170,Fernanda 2170,Belo Horizonte,49
+2171,Ana 2171,Fortaleza,37
+2172,Carlos 2172,Curitiba,35
+2173,Ana 2173,Fortaleza,75
+2174,Helena 2174,Belo Horizonte,20
+2175,Bruno 2175,Belo Horizonte,26
+2176,Juliana 2176,Salvador,72
+2177,Juliana 2177,São Paulo,80
+2178,Helena 2178,Rio de Janeiro,58
+2179,Gabriel 2179,Rio de Janeiro,18
+2180,Daniela 2180,Rio de Janeiro,64
+2181,Daniela 2181,Porto Alegre,56
+2182,Eduardo 2182,Rio de Janeiro,74
+2183,Fernanda 2183,Porto Alegre,44
+2184,Carlos 2184,Rio de Janeiro,26
+2185,Gabriel 2185,São Paulo,23
+2186,Carlos 2186,Belo Horizonte,39
+2187,Igor 2187,Recife,37
+2188,Eduardo 2188,Curitiba,68
+2189,Carlos 2189,São Paulo,38
+2190,Gabriel 2190,Curitiba,60
+2191,Juliana 2191,Porto Alegre,30
+2192,Carlos 2192,Salvador,28
+2193,Daniela 2193,Recife,25
+2194,Igor 2194,Curitiba,37
+2195,Daniela 2195,Recife,69
+2196,Helena 2196,Fortaleza,51
+2197,Helena 2197,São Paulo,26
+2198,Ana 2198,São Paulo,55
+2199,Igor 2199,Salvador,52
+2200,Helena 2200,Fortaleza,22
+2201,Fernanda 2201,Curitiba,78
+2202,Igor 2202,Rio de Janeiro,41
+2203,Daniela 2203,Porto Alegre,59
+2204,Ana 2204,Curitiba,34
+2205,Ana 2205,Recife,69
+2206,Daniela 2206,Porto Alegre,22
+2207,Carlos 2207,Salvador,45
+2208,Fernanda 2208,Curitiba,40
+2209,Gabriel 2209,Recife,61
+2210,Ana 2210,Porto Alegre,39
+2211,Daniela 2211,Salvador,74
+2212,Ana 2212,Rio de Janeiro,21
+2213,Igor 2213,Rio de Janeiro,67
+2214,Eduardo 2214,Curitiba,36
+2215,Ana 2215,Porto Alegre,64
+2216,Ana 2216,Porto Alegre,63
+2217,Gabriel 2217,São Paulo,20
+2218,Helena 2218,Curitiba,23
+2219,Helena 2219,Recife,43
+2220,Igor 2220,Rio de Janeiro,44
+2221,Daniela 2221,Porto Alegre,78
+2222,Ana 2222,Belo Horizonte,75
+2223,Daniela 2223,Rio de Janeiro,65
+2224,Carlos 2224,Curitiba,59
+2225,Helena 2225,Fortaleza,40
+2226,Fernanda 2226,Curitiba,25
+2227,Carlos 2227,Porto Alegre,52
+2228,Gabriel 2228,Rio de Janeiro,67
+2229,Juliana 2229,São Paulo,73
+2230,Bruno 2230,Belo Horizonte,56
+2231,Gabriel 2231,Salvador,43
+2232,Daniela 2232,Fortaleza,32
+2233,Helena 2233,São Paulo,23
+2234,Bruno 2234,Rio de Janeiro,26
+2235,Eduardo 2235,Salvador,26
+2236,Carlos 2236,Salvador,59
+2237,Eduardo 2237,Porto Alegre,78
+2238,Gabriel 2238,Rio de Janeiro,46
+2239,Helena 2239,Salvador,36
+2240,Gabriel 2240,Fortaleza,46
+2241,Igor 2241,Salvador,78
+2242,Fernanda 2242,Porto Alegre,71
+2243,Eduardo 2243,Porto Alegre,36
+2244,Gabriel 2244,Recife,33
+2245,Daniela 2245,Belo Horizonte,30
+2246,Fernanda 2246,São Paulo,36
+2247,Ana 2247,São Paulo,58
+2248,Fernanda 2248,São Paulo,40
+2249,Carlos 2249,Porto Alegre,34
+2250,Bruno 2250,Curitiba,67
+2251,Fernanda 2251,São Paulo,30
+2252,Daniela 2252,São Paulo,29
+2253,Helena 2253,Rio de Janeiro,58
+2254,Ana 2254,Belo Horizonte,73
+2255,Bruno 2255,Curitiba,18
+2256,Fernanda 2256,Porto Alegre,60
+2257,Fernanda 2257,Belo Horizonte,22
+2258,Carlos 2258,Porto Alegre,74
+2259,Helena 2259,Curitiba,43
+2260,Ana 2260,São Paulo,42
+2261,Igor 2261,Porto Alegre,70
+2262,Eduardo 2262,Porto Alegre,43
+2263,Fernanda 2263,São Paulo,40
+2264,Gabriel 2264,Curitiba,79
+2265,Eduardo 2265,São Paulo,73
+2266,Helena 2266,São Paulo,18
+2267,Fernanda 2267,Recife,74
+2268,Bruno 2268,Rio de Janeiro,64
+2269,Bruno 2269,Porto Alegre,77
+2270,Ana 2270,Recife,61
+2271,Igor 2271,Salvador,48
+2272,Fernanda 2272,Fortaleza,29
+2273,Helena 2273,Salvador,27
+2274,Eduardo 2274,Belo Horizonte,22
+2275,Daniela 2275,Recife,23
+2276,Gabriel 2276,Rio de Janeiro,63
+2277,Daniela 2277,Porto Alegre,38
+2278,Carlos 2278,Salvador,80
+2279,Carlos 2279,Rio de Janeiro,51
+2280,Eduardo 2280,Belo Horizonte,74
+2281,Helena 2281,São Paulo,62
+2282,Juliana 2282,Salvador,47
+2283,Daniela 2283,São Paulo,39
+2284,Ana 2284,Belo Horizonte,50
+2285,Juliana 2285,Belo Horizonte,21
+2286,Eduardo 2286,Curitiba,20
+2287,Gabriel 2287,Fortaleza,43
+2288,Juliana 2288,Porto Alegre,25
+2289,Daniela 2289,Salvador,19
+2290,Fernanda 2290,Curitiba,29
+2291,Eduardo 2291,Recife,75
+2292,Bruno 2292,Belo Horizonte,52
+2293,Juliana 2293,Curitiba,55
+2294,Bruno 2294,Porto Alegre,61
+2295,Carlos 2295,São Paulo,79
+2296,Ana 2296,São Paulo,49
+2297,Carlos 2297,Fortaleza,26
+2298,Juliana 2298,Fortaleza,68
+2299,Bruno 2299,Belo Horizonte,46
+2300,Daniela 2300,Rio de Janeiro,38
+2301,Ana 2301,São Paulo,80
+2302,Fernanda 2302,Curitiba,75
+2303,Carlos 2303,Salvador,32
+2304,Ana 2304,Salvador,67
+2305,Juliana 2305,Recife,36
+2306,Carlos 2306,Belo Horizonte,64
+2307,Fernanda 2307,Belo Horizonte,34
+2308,Fernanda 2308,Curitiba,77
+2309,Bruno 2309,Salvador,20
+2310,Fernanda 2310,Fortaleza,66
+2311,Igor 2311,Recife,77
+2312,Helena 2312,Salvador,33
+2313,Igor 2313,Belo Horizonte,44
+2314,Carlos 2314,Belo Horizonte,40
+2315,Fernanda 2315,Recife,73
+2316,Juliana 2316,Curitiba,45
+2317,Juliana 2317,São Paulo,30
+2318,Juliana 2318,Salvador,46
+2319,Bruno 2319,Salvador,74
+2320,Fernanda 2320,Fortaleza,31
+2321,Bruno 2321,Rio de Janeiro,53
+2322,Gabriel 2322,Rio de Janeiro,18
+2323,Igor 2323,São Paulo,60
+2324,Daniela 2324,Belo Horizonte,21
+2325,Eduardo 2325,São Paulo,40
+2326,Eduardo 2326,Curitiba,71
+2327,Fernanda 2327,São Paulo,58
+2328,Igor 2328,Porto Alegre,59
+2329,Bruno 2329,Belo Horizonte,78
+2330,Eduardo 2330,Fortaleza,75
+2331,Gabriel 2331,Rio de Janeiro,49
+2332,Ana 2332,Belo Horizonte,22
+2333,Fernanda 2333,Salvador,39
+2334,Carlos 2334,Fortaleza,38
+2335,Ana 2335,Recife,78
+2336,Igor 2336,Belo Horizonte,40
+2337,Helena 2337,Porto Alegre,66
+2338,Igor 2338,Recife,47
+2339,Carlos 2339,São Paulo,74
+2340,Igor 2340,Fortaleza,55
+2341,Igor 2341,Fortaleza,18
+2342,Gabriel 2342,Recife,61
+2343,Bruno 2343,Salvador,71
+2344,Carlos 2344,Belo Horizonte,22
+2345,Fernanda 2345,Rio de Janeiro,25
+2346,Fernanda 2346,São Paulo,43
+2347,Bruno 2347,Porto Alegre,45
+2348,Gabriel 2348,Recife,80
+2349,Eduardo 2349,Rio de Janeiro,41
+2350,Ana 2350,Salvador,75
+2351,Gabriel 2351,Fortaleza,18
+2352,Carlos 2352,Salvador,73
+2353,Fernanda 2353,Fortaleza,74
+2354,Bruno 2354,Salvador,19
+2355,Igor 2355,Rio de Janeiro,42
+2356,Ana 2356,Curitiba,36
+2357,Fernanda 2357,Recife,48
+2358,Gabriel 2358,Fortaleza,67
+2359,Fernanda 2359,São Paulo,77
+2360,Gabriel 2360,Porto Alegre,31
+2361,Juliana 2361,Salvador,34
+2362,Helena 2362,Salvador,55
+2363,Eduardo 2363,Rio de Janeiro,60
+2364,Juliana 2364,Porto Alegre,61
+2365,Ana 2365,Fortaleza,68
+2366,Gabriel 2366,Fortaleza,38
+2367,Eduardo 2367,Curitiba,54
+2368,Daniela 2368,Recife,34
+2369,Eduardo 2369,Porto Alegre,49
+2370,Gabriel 2370,Fortaleza,40
+2371,Daniela 2371,Porto Alegre,53
+2372,Carlos 2372,Rio de Janeiro,25
+2373,Gabriel 2373,São Paulo,76
+2374,Carlos 2374,Rio de Janeiro,73
+2375,Carlos 2375,Curitiba,32
+2376,Daniela 2376,Fortaleza,52
+2377,Bruno 2377,Porto Alegre,74
+2378,Igor 2378,Belo Horizonte,22
+2379,Ana 2379,Fortaleza,42
+2380,Eduardo 2380,Salvador,60
+2381,Ana 2381,São Paulo,79
+2382,Carlos 2382,São Paulo,29
+2383,Igor 2383,Porto Alegre,68
+2384,Helena 2384,Curitiba,47
+2385,Ana 2385,Recife,48
+2386,Igor 2386,Recife,78
+2387,Daniela 2387,Porto Alegre,78
+2388,Fernanda 2388,Belo Horizonte,71
+2389,Bruno 2389,Recife,35
+2390,Gabriel 2390,Rio de Janeiro,64
+2391,Helena 2391,São Paulo,27
+2392,Eduardo 2392,Rio de Janeiro,77
+2393,Juliana 2393,Recife,78
+2394,Juliana 2394,Curitiba,71
+2395,Helena 2395,Salvador,47
+2396,Bruno 2396,Recife,18
+2397,Ana 2397,Recife,32
+2398,Juliana 2398,Salvador,34
+2399,Fernanda 2399,Porto Alegre,23
+2400,Juliana 2400,Curitiba,63
+2401,Bruno 2401,Rio de Janeiro,43
+2402,Bruno 2402,São Paulo,20
+2403,Bruno 2403,Rio de Janeiro,44
+2404,Carlos 2404,Curitiba,30
+2405,Igor 2405,Belo Horizonte,45
+2406,Bruno 2406,Porto Alegre,76
+2407,Fernanda 2407,Fortaleza,59
+2408,Bruno 2408,São Paulo,36
+2409,Daniela 2409,Salvador,18
+2410,Helena 2410,Recife,65
+2411,Eduardo 2411,Porto Alegre,20
+2412,Ana 2412,Salvador,32
+2413,Juliana 2413,Porto Alegre,34
+2414,Bruno 2414,Porto Alegre,39
+2415,Helena 2415,Salvador,70
+2416,Ana 2416,Rio de Janeiro,65
+2417,Juliana 2417,Salvador,70
+2418,Daniela 2418,Belo Horizonte,79
+2419,Carlos 2419,São Paulo,38
+2420,Eduardo 2420,Recife,36
+2421,Helena 2421,Salvador,27
+2422,Daniela 2422,São Paulo,29
+2423,Igor 2423,Fortaleza,59
+2424,Juliana 2424,Belo Horizonte,28
+2425,Juliana 2425,Salvador,31
+2426,Juliana 2426,Salvador,32
+2427,Ana 2427,Fortaleza,22
+2428,Igor 2428,Fortaleza,35
+2429,Carlos 2429,Rio de Janeiro,77
+2430,Gabriel 2430,Belo Horizonte,52
+2431,Gabriel 2431,Recife,58
+2432,Carlos 2432,São Paulo,35
+2433,Daniela 2433,Porto Alegre,28
+2434,Carlos 2434,Porto Alegre,59
+2435,Helena 2435,Recife,46
+2436,Igor 2436,Belo Horizonte,47
+2437,Gabriel 2437,Rio de Janeiro,34
+2438,Bruno 2438,Recife,23
+2439,Daniela 2439,Salvador,60
+2440,Bruno 2440,Porto Alegre,77
+2441,Ana 2441,Recife,58
+2442,Ana 2442,Fortaleza,29
+2443,Gabriel 2443,Salvador,75
+2444,Carlos 2444,Rio de Janeiro,31
+2445,Carlos 2445,Salvador,79
+2446,Igor 2446,Fortaleza,49
+2447,Daniela 2447,Recife,50
+2448,Ana 2448,Belo Horizonte,32
+2449,Eduardo 2449,São Paulo,30
+2450,Fernanda 2450,Curitiba,65
+2451,Fernanda 2451,Rio de Janeiro,42
+2452,Helena 2452,Belo Horizonte,31
+2453,Eduardo 2453,Fortaleza,32
+2454,Igor 2454,Porto Alegre,64
+2455,Carlos 2455,Recife,59
+2456,Fernanda 2456,Curitiba,58
+2457,Ana 2457,Rio de Janeiro,26
+2458,Igor 2458,Porto Alegre,42
+2459,Gabriel 2459,Porto Alegre,35
+2460,Helena 2460,Recife,61
+2461,Daniela 2461,Fortaleza,39
+2462,Ana 2462,Salvador,31
+2463,Daniela 2463,Salvador,18
+2464,Carlos 2464,Belo Horizonte,62
+2465,Carlos 2465,São Paulo,65
+2466,Fernanda 2466,Porto Alegre,42
+2467,Ana 2467,Porto Alegre,40
+2468,Igor 2468,Belo Horizonte,73
+2469,Ana 2469,Belo Horizonte,23
+2470,Daniela 2470,Porto Alegre,62
+2471,Igor 2471,Recife,37
+2472,Daniela 2472,Porto Alegre,27
+2473,Fernanda 2473,São Paulo,73
+2474,Helena 2474,Porto Alegre,25
+2475,Fernanda 2475,Curitiba,68
+2476,Eduardo 2476,Rio de Janeiro,72
+2477,Juliana 2477,Belo Horizonte,19
+2478,Carlos 2478,Salvador,71
+2479,Carlos 2479,Recife,30
+2480,Bruno 2480,Fortaleza,74
+2481,Eduardo 2481,Belo Horizonte,66
+2482,Helena 2482,Belo Horizonte,60
+2483,Daniela 2483,Recife,72
+2484,Carlos 2484,Porto Alegre,44
+2485,Ana 2485,Salvador,53
+2486,Igor 2486,Curitiba,27
+2487,Igor 2487,Fortaleza,59
+2488,Igor 2488,Curitiba,60
+2489,Carlos 2489,Rio de Janeiro,59
+2490,Bruno 2490,São Paulo,69
+2491,Eduardo 2491,Porto Alegre,44
+2492,Daniela 2492,Recife,59
+2493,Ana 2493,Belo Horizonte,78
+2494,Juliana 2494,Recife,64
+2495,Helena 2495,Curitiba,30
+2496,Juliana 2496,Fortaleza,59
+2497,Juliana 2497,Curitiba,25
+2498,Daniela 2498,Belo Horizonte,29
+2499,Gabriel 2499,Rio de Janeiro,24
+2500,Fernanda 2500,Recife,72
+2501,Daniela 2501,Recife,63
+2502,Ana 2502,Porto Alegre,47
+2503,Igor 2503,Salvador,44
+2504,Gabriel 2504,Rio de Janeiro,57
+2505,Igor 2505,Rio de Janeiro,23
+2506,Bruno 2506,Recife,41
+2507,Igor 2507,Recife,19
+2508,Igor 2508,Recife,47
+2509,Bruno 2509,Salvador,55
+2510,Helena 2510,Fortaleza,28
+2511,Daniela 2511,Salvador,69
+2512,Bruno 2512,Curitiba,68
+2513,Helena 2513,Recife,28
+2514,Ana 2514,São Paulo,79
+2515,Juliana 2515,Salvador,60
+2516,Juliana 2516,São Paulo,38
+2517,Carlos 2517,Belo Horizonte,71
+2518,Ana 2518,Salvador,26
+2519,Eduardo 2519,Curitiba,59
+2520,Eduardo 2520,São Paulo,30
+2521,Juliana 2521,Recife,45
+2522,Juliana 2522,Recife,58
+2523,Daniela 2523,Curitiba,45
+2524,Bruno 2524,Salvador,39
+2525,Gabriel 2525,Porto Alegre,65
+2526,Fernanda 2526,São Paulo,22
+2527,Bruno 2527,Porto Alegre,44
+2528,Carlos 2528,Fortaleza,25
+2529,Igor 2529,Recife,58
+2530,Gabriel 2530,Belo Horizonte,20
+2531,Igor 2531,Curitiba,50
+2532,Helena 2532,Recife,66
+2533,Igor 2533,Belo Horizonte,23
+2534,Gabriel 2534,Curitiba,45
+2535,Ana 2535,Belo Horizonte,51
+2536,Eduardo 2536,Salvador,53
+2537,Igor 2537,Recife,44
+2538,Eduardo 2538,Rio de Janeiro,23
+2539,Juliana 2539,Rio de Janeiro,29
+2540,Helena 2540,Curitiba,44
+2541,Bruno 2541,Porto Alegre,22
+2542,Igor 2542,Curitiba,66
+2543,Bruno 2543,Rio de Janeiro,29
+2544,Igor 2544,Curitiba,72
+2545,Eduardo 2545,Curitiba,44
+2546,Bruno 2546,Recife,59
+2547,Fernanda 2547,Salvador,71
+2548,Juliana 2548,Salvador,47
+2549,Igor 2549,Curitiba,70
+2550,Bruno 2550,Salvador,27
+2551,Eduardo 2551,Salvador,32
+2552,Gabriel 2552,Rio de Janeiro,27
+2553,Ana 2553,Curitiba,36
+2554,Bruno 2554,Recife,79
+2555,Carlos 2555,São Paulo,78
+2556,Gabriel 2556,Curitiba,77
+2557,Ana 2557,Recife,49
+2558,Carlos 2558,Belo Horizonte,50
+2559,Daniela 2559,Belo Horizonte,54
+2560,Igor 2560,Recife,68
+2561,Daniela 2561,Porto Alegre,79
+2562,Carlos 2562,Belo Horizonte,30
+2563,Carlos 2563,Recife,45
+2564,Carlos 2564,Porto Alegre,28
+2565,Ana 2565,Salvador,60
+2566,Daniela 2566,São Paulo,78
+2567,Carlos 2567,Rio de Janeiro,32
+2568,Bruno 2568,São Paulo,52
+2569,Igor 2569,Rio de Janeiro,47
+2570,Ana 2570,Porto Alegre,21
+2571,Igor 2571,Fortaleza,66
+2572,Fernanda 2572,Salvador,36
+2573,Bruno 2573,São Paulo,19
+2574,Eduardo 2574,Recife,63
+2575,Gabriel 2575,Curitiba,30
+2576,Igor 2576,Fortaleza,27
+2577,Fernanda 2577,Fortaleza,32
+2578,Helena 2578,Porto Alegre,26
+2579,Eduardo 2579,Rio de Janeiro,48
+2580,Helena 2580,Belo Horizonte,24
+2581,Eduardo 2581,Curitiba,51
+2582,Juliana 2582,Recife,23
+2583,Eduardo 2583,Belo Horizonte,67
+2584,Eduardo 2584,Porto Alegre,50
+2585,Ana 2585,Fortaleza,43
+2586,Carlos 2586,Recife,30
+2587,Juliana 2587,São Paulo,68
+2588,Carlos 2588,São Paulo,74
+2589,Ana 2589,Salvador,71
+2590,Carlos 2590,Salvador,59
+2591,Gabriel 2591,São Paulo,18
+2592,Juliana 2592,Belo Horizonte,45
+2593,Eduardo 2593,São Paulo,22
+2594,Juliana 2594,São Paulo,74
+2595,Bruno 2595,Curitiba,34
+2596,Juliana 2596,Porto Alegre,29
+2597,Daniela 2597,Curitiba,61
+2598,Daniela 2598,Fortaleza,54
+2599,Gabriel 2599,Porto Alegre,19
+2600,Gabriel 2600,Belo Horizonte,78
+2601,Ana 2601,Belo Horizonte,33
+2602,Igor 2602,Porto Alegre,19
+2603,Daniela 2603,Porto Alegre,70
+2604,Daniela 2604,Salvador,34
+2605,Helena 2605,Porto Alegre,19
+2606,Igor 2606,Porto Alegre,51
+2607,Eduardo 2607,Curitiba,59
+2608,Ana 2608,Rio de Janeiro,50
+2609,Igor 2609,Salvador,37
+2610,Fernanda 2610,Salvador,43
+2611,Carlos 2611,Porto Alegre,36
+2612,Helena 2612,São Paulo,79
+2613,Igor 2613,São Paulo,56
+2614,Ana 2614,São Paulo,28
+2615,Ana 2615,Fortaleza,23
+2616,Gabriel 2616,Salvador,52
+2617,Igor 2617,Rio de Janeiro,75
+2618,Eduardo 2618,São Paulo,26
+2619,Bruno 2619,Recife,28
+2620,Ana 2620,Curitiba,37
+2621,Juliana 2621,Salvador,54
+2622,Daniela 2622,Belo Horizonte,44
+2623,Helena 2623,Rio de Janeiro,37
+2624,Igor 2624,Recife,28
+2625,Igor 2625,Belo Horizonte,45
+2626,Juliana 2626,Curitiba,66
+2627,Gabriel 2627,Recife,46
+2628,Ana 2628,Fortaleza,48
+2629,Fernanda 2629,Porto Alegre,73
+2630,Daniela 2630,Curitiba,72
+2631,Gabriel 2631,Rio de Janeiro,78
+2632,Daniela 2632,Porto Alegre,54
+2633,Bruno 2633,Rio de Janeiro,59
+2634,Fernanda 2634,Porto Alegre,39
+2635,Bruno 2635,Rio de Janeiro,23
+2636,Igor 2636,São Paulo,19
+2637,Igor 2637,Porto Alegre,57
+2638,Bruno 2638,São Paulo,64
+2639,Daniela 2639,Porto Alegre,61
+2640,Ana 2640,Rio de Janeiro,31
+2641,Juliana 2641,Belo Horizonte,44
+2642,Fernanda 2642,Salvador,44
+2643,Eduardo 2643,Porto Alegre,54
+2644,Fernanda 2644,Recife,78
+2645,Ana 2645,São Paulo,74
+2646,Ana 2646,Porto Alegre,24
+2647,Eduardo 2647,Recife,34
+2648,Gabriel 2648,Rio de Janeiro,33
+2649,Helena 2649,Rio de Janeiro,26
+2650,Daniela 2650,Curitiba,55
+2651,Igor 2651,Porto Alegre,47
+2652,Ana 2652,Curitiba,76
+2653,Helena 2653,Porto Alegre,20
+2654,Fernanda 2654,Belo Horizonte,39
+2655,Juliana 2655,Curitiba,71
+2656,Fernanda 2656,Salvador,68
+2657,Gabriel 2657,Curitiba,33
+2658,Carlos 2658,Recife,34
+2659,Daniela 2659,Belo Horizonte,44
+2660,Bruno 2660,São Paulo,32
+2661,Daniela 2661,Curitiba,40
+2662,Daniela 2662,Porto Alegre,65
+2663,Daniela 2663,Belo Horizonte,51
+2664,Igor 2664,Fortaleza,56
+2665,Fernanda 2665,Fortaleza,24
+2666,Bruno 2666,São Paulo,23
+2667,Helena 2667,Porto Alegre,62
+2668,Gabriel 2668,Rio de Janeiro,78
+2669,Igor 2669,Recife,53
+2670,Fernanda 2670,Belo Horizonte,62
+2671,Helena 2671,Porto Alegre,19
+2672,Eduardo 2672,Rio de Janeiro,49
+2673,Daniela 2673,Porto Alegre,74
+2674,Eduardo 2674,Rio de Janeiro,42
+2675,Ana 2675,Salvador,30
+2676,Igor 2676,Fortaleza,53
+2677,Igor 2677,São Paulo,22
+2678,Carlos 2678,Rio de Janeiro,61
+2679,Helena 2679,Salvador,63
+2680,Carlos 2680,Salvador,34
+2681,Eduardo 2681,Curitiba,60
+2682,Ana 2682,São Paulo,54
+2683,Carlos 2683,Salvador,39
+2684,Gabriel 2684,Rio de Janeiro,75
+2685,Igor 2685,Salvador,25
+2686,Bruno 2686,Salvador,74
+2687,Daniela 2687,Rio de Janeiro,72
+2688,Carlos 2688,São Paulo,19
+2689,Helena 2689,Salvador,61
+2690,Eduardo 2690,Salvador,37
+2691,Carlos 2691,Belo Horizonte,30
+2692,Juliana 2692,Curitiba,76
+2693,Bruno 2693,São Paulo,19
+2694,Bruno 2694,Belo Horizonte,77
+2695,Fernanda 2695,Belo Horizonte,55
+2696,Helena 2696,Rio de Janeiro,44
+2697,Gabriel 2697,Fortaleza,77
+2698,Igor 2698,Curitiba,48
+2699,Igor 2699,Rio de Janeiro,25
+2700,Gabriel 2700,Curitiba,52
+2701,Juliana 2701,Porto Alegre,72
+2702,Juliana 2702,Rio de Janeiro,62
+2703,Igor 2703,Fortaleza,78
+2704,Juliana 2704,Curitiba,37
+2705,Gabriel 2705,Curitiba,67
+2706,Carlos 2706,Porto Alegre,52
+2707,Fernanda 2707,São Paulo,69
+2708,Carlos 2708,Fortaleza,33
+2709,Gabriel 2709,Curitiba,22
+2710,Igor 2710,Recife,58
+2711,Juliana 2711,Curitiba,24
+2712,Gabriel 2712,Belo Horizonte,44
+2713,Ana 2713,Belo Horizonte,50
+2714,Ana 2714,Belo Horizonte,73
+2715,Bruno 2715,Belo Horizonte,64
+2716,Bruno 2716,Rio de Janeiro,60
+2717,Juliana 2717,Rio de Janeiro,48
+2718,Fernanda 2718,Porto Alegre,62
+2719,Bruno 2719,Recife,32
+2720,Daniela 2720,Recife,29
+2721,Fernanda 2721,Porto Alegre,75
+2722,Eduardo 2722,Belo Horizonte,36
+2723,Bruno 2723,Fortaleza,31
+2724,Bruno 2724,São Paulo,35
+2725,Daniela 2725,Belo Horizonte,73
+2726,Igor 2726,Salvador,19
+2727,Ana 2727,São Paulo,26
+2728,Eduardo 2728,Curitiba,71
+2729,Bruno 2729,Rio de Janeiro,22
+2730,Gabriel 2730,Recife,26
+2731,Ana 2731,Belo Horizonte,73
+2732,Eduardo 2732,Rio de Janeiro,35
+2733,Carlos 2733,Curitiba,36
+2734,Gabriel 2734,Curitiba,54
+2735,Daniela 2735,Rio de Janeiro,69
+2736,Daniela 2736,São Paulo,63
+2737,Bruno 2737,Fortaleza,33
+2738,Eduardo 2738,Recife,31
+2739,Juliana 2739,Rio de Janeiro,68
+2740,Fernanda 2740,Salvador,29
+2741,Helena 2741,Rio de Janeiro,64
+2742,Eduardo 2742,Rio de Janeiro,63
+2743,Ana 2743,Porto Alegre,77
+2744,Gabriel 2744,Salvador,79
+2745,Igor 2745,Rio de Janeiro,57
+2746,Gabriel 2746,São Paulo,59
+2747,Helena 2747,Rio de Janeiro,80
+2748,Igor 2748,São Paulo,28
+2749,Ana 2749,Salvador,78
+2750,Carlos 2750,Salvador,25
+2751,Eduardo 2751,Porto Alegre,38
+2752,Ana 2752,Curitiba,33
+2753,Gabriel 2753,Recife,53
+2754,Juliana 2754,Curitiba,30
+2755,Fernanda 2755,Belo Horizonte,21
+2756,Carlos 2756,Fortaleza,76
+2757,Bruno 2757,Recife,40
+2758,Ana 2758,Porto Alegre,66
+2759,Gabriel 2759,Fortaleza,57
+2760,Fernanda 2760,Fortaleza,21
+2761,Eduardo 2761,Rio de Janeiro,23
+2762,Helena 2762,Rio de Janeiro,79
+2763,Carlos 2763,Curitiba,76
+2764,Bruno 2764,Porto Alegre,40
+2765,Ana 2765,São Paulo,34
+2766,Helena 2766,Belo Horizonte,64
+2767,Gabriel 2767,São Paulo,40
+2768,Juliana 2768,Belo Horizonte,21
+2769,Juliana 2769,Porto Alegre,33
+2770,Ana 2770,Salvador,19
+2771,Ana 2771,Porto Alegre,36
+2772,Carlos 2772,São Paulo,29
+2773,Ana 2773,Recife,73
+2774,Helena 2774,São Paulo,31
+2775,Eduardo 2775,Curitiba,65
+2776,Ana 2776,Fortaleza,34
+2777,Bruno 2777,Curitiba,54
+2778,Juliana 2778,São Paulo,28
+2779,Fernanda 2779,Porto Alegre,32
+2780,Bruno 2780,Curitiba,77
+2781,Helena 2781,Fortaleza,59
+2782,Eduardo 2782,Curitiba,69
+2783,Carlos 2783,Porto Alegre,57
+2784,Helena 2784,Porto Alegre,42
+2785,Fernanda 2785,Salvador,67
+2786,Eduardo 2786,Salvador,44
+2787,Bruno 2787,Recife,32
+2788,Daniela 2788,Porto Alegre,73
+2789,Ana 2789,Salvador,52
+2790,Ana 2790,Rio de Janeiro,60
+2791,Igor 2791,Porto Alegre,57
+2792,Fernanda 2792,São Paulo,38
+2793,Fernanda 2793,Recife,49
+2794,Igor 2794,Rio de Janeiro,79
+2795,Ana 2795,Fortaleza,63
+2796,Gabriel 2796,Recife,60
+2797,Bruno 2797,Fortaleza,26
+2798,Igor 2798,Salvador,23
+2799,Juliana 2799,São Paulo,73
+2800,Daniela 2800,Rio de Janeiro,53
+2801,Helena 2801,São Paulo,20
+2802,Helena 2802,Recife,40
+2803,Igor 2803,Belo Horizonte,36
+2804,Carlos 2804,Rio de Janeiro,65
+2805,Ana 2805,Curitiba,80
+2806,Helena 2806,Porto Alegre,74
+2807,Helena 2807,Salvador,79
+2808,Ana 2808,Fortaleza,72
+2809,Daniela 2809,Rio de Janeiro,25
+2810,Igor 2810,Recife,68
+2811,Bruno 2811,Recife,80
+2812,Juliana 2812,Fortaleza,18
+2813,Igor 2813,Salvador,35
+2814,Eduardo 2814,Salvador,20
+2815,Carlos 2815,Rio de Janeiro,49
+2816,Ana 2816,Fortaleza,20
+2817,Ana 2817,Belo Horizonte,73
+2818,Helena 2818,Salvador,41
+2819,Igor 2819,Recife,28
+2820,Gabriel 2820,Belo Horizonte,18
+2821,Bruno 2821,Salvador,70
+2822,Fernanda 2822,Recife,58
+2823,Juliana 2823,Curitiba,73
+2824,Carlos 2824,Rio de Janeiro,35
+2825,Ana 2825,Belo Horizonte,30
+2826,Eduardo 2826,São Paulo,76
+2827,Gabriel 2827,Recife,65
+2828,Fernanda 2828,Rio de Janeiro,76
+2829,Helena 2829,São Paulo,64
+2830,Juliana 2830,Belo Horizonte,80
+2831,Carlos 2831,Porto Alegre,44
+2832,Ana 2832,Belo Horizonte,59
+2833,Carlos 2833,Rio de Janeiro,53
+2834,Helena 2834,Rio de Janeiro,57
+2835,Juliana 2835,Belo Horizonte,42
+2836,Fernanda 2836,São Paulo,29
+2837,Juliana 2837,Rio de Janeiro,27
+2838,Helena 2838,Curitiba,28
+2839,Ana 2839,Belo Horizonte,22
+2840,Fernanda 2840,Fortaleza,32
+2841,Daniela 2841,Fortaleza,71
+2842,Gabriel 2842,São Paulo,80
+2843,Bruno 2843,São Paulo,23
+2844,Ana 2844,Rio de Janeiro,79
+2845,Daniela 2845,Curitiba,34
+2846,Fernanda 2846,Recife,64
+2847,Bruno 2847,Recife,74
+2848,Igor 2848,Salvador,66
+2849,Igor 2849,Recife,22
+2850,Fernanda 2850,Curitiba,68
+2851,Ana 2851,São Paulo,73
+2852,Daniela 2852,Belo Horizonte,34
+2853,Eduardo 2853,Curitiba,49
+2854,Daniela 2854,Fortaleza,39
+2855,Igor 2855,Salvador,62
+2856,Carlos 2856,Salvador,76
+2857,Eduardo 2857,Curitiba,61
+2858,Igor 2858,São Paulo,31
+2859,Helena 2859,Belo Horizonte,58
+2860,Eduardo 2860,São Paulo,29
+2861,Fernanda 2861,Rio de Janeiro,78
+2862,Carlos 2862,Fortaleza,45
+2863,Daniela 2863,Recife,80
+2864,Fernanda 2864,Belo Horizonte,24
+2865,Carlos 2865,Recife,35
+2866,Igor 2866,Fortaleza,79
+2867,Gabriel 2867,Fortaleza,47
+2868,Gabriel 2868,Fortaleza,24
+2869,Carlos 2869,Belo Horizonte,79
+2870,Daniela 2870,Fortaleza,72
+2871,Carlos 2871,Porto Alegre,19
+2872,Juliana 2872,Porto Alegre,45
+2873,Bruno 2873,Curitiba,36
+2874,Fernanda 2874,Curitiba,77
+2875,Helena 2875,Salvador,72
+2876,Gabriel 2876,Belo Horizonte,33
+2877,Bruno 2877,Belo Horizonte,36
+2878,Fernanda 2878,Porto Alegre,21
+2879,Igor 2879,Porto Alegre,74
+2880,Fernanda 2880,Rio de Janeiro,57
+2881,Carlos 2881,Rio de Janeiro,38
+2882,Gabriel 2882,Recife,76
+2883,Ana 2883,Fortaleza,23
+2884,Juliana 2884,São Paulo,25
+2885,Juliana 2885,Belo Horizonte,79
+2886,Ana 2886,Salvador,65
+2887,Igor 2887,Porto Alegre,25
+2888,Juliana 2888,Curitiba,60
+2889,Helena 2889,Rio de Janeiro,67
+2890,Gabriel 2890,São Paulo,40
+2891,Igor 2891,Salvador,74
+2892,Igor 2892,Fortaleza,70
+2893,Helena 2893,Porto Alegre,63
+2894,Bruno 2894,Fortaleza,55
+2895,Juliana 2895,Salvador,25
+2896,Eduardo 2896,Salvador,61
+2897,Bruno 2897,Curitiba,46
+2898,Juliana 2898,Salvador,69
+2899,Ana 2899,São Paulo,49
+2900,Ana 2900,São Paulo,26
+2901,Carlos 2901,Porto Alegre,62
+2902,Eduardo 2902,Belo Horizonte,34
+2903,Ana 2903,Rio de Janeiro,57
+2904,Bruno 2904,São Paulo,75
+2905,Gabriel 2905,São Paulo,75
+2906,Igor 2906,Fortaleza,68
+2907,Carlos 2907,Salvador,72
+2908,Gabriel 2908,Curitiba,51
+2909,Gabriel 2909,Porto Alegre,78
+2910,Bruno 2910,Recife,50
+2911,Ana 2911,Porto Alegre,31
+2912,Juliana 2912,Fortaleza,76
+2913,Carlos 2913,Rio de Janeiro,49
+2914,Carlos 2914,Porto Alegre,22
+2915,Juliana 2915,Recife,78
+2916,Helena 2916,Porto Alegre,70
+2917,Daniela 2917,São Paulo,45
+2918,Igor 2918,Salvador,30
+2919,Ana 2919,Fortaleza,69
+2920,Ana 2920,Curitiba,69
+2921,Ana 2921,Fortaleza,47
+2922,Gabriel 2922,São Paulo,30
+2923,Bruno 2923,Porto Alegre,80
+2924,Eduardo 2924,Recife,62
+2925,Bruno 2925,Porto Alegre,23
+2926,Juliana 2926,Curitiba,34
+2927,Daniela 2927,Rio de Janeiro,71
+2928,Carlos 2928,Salvador,21
+2929,Carlos 2929,Belo Horizonte,23
+2930,Helena 2930,Salvador,24
+2931,Bruno 2931,Salvador,31
+2932,Eduardo 2932,Belo Horizonte,44
+2933,Carlos 2933,Rio de Janeiro,66
+2934,Bruno 2934,Fortaleza,45
+2935,Juliana 2935,Curitiba,45
+2936,Juliana 2936,Rio de Janeiro,76
+2937,Gabriel 2937,São Paulo,31
+2938,Juliana 2938,Salvador,74
+2939,Eduardo 2939,São Paulo,60
+2940,Gabriel 2940,Rio de Janeiro,69
+2941,Helena 2941,Rio de Janeiro,45
+2942,Helena 2942,Porto Alegre,46
+2943,Eduardo 2943,Salvador,69
+2944,Fernanda 2944,Curitiba,66
+2945,Ana 2945,Porto Alegre,38
+2946,Daniela 2946,Fortaleza,48
+2947,Fernanda 2947,Porto Alegre,64
+2948,Juliana 2948,São Paulo,41
+2949,Eduardo 2949,Porto Alegre,38
+2950,Fernanda 2950,Belo Horizonte,67
+2951,Eduardo 2951,Rio de Janeiro,36
+2952,Bruno 2952,Curitiba,67
+2953,Fernanda 2953,Rio de Janeiro,37
+2954,Gabriel 2954,São Paulo,33
+2955,Gabriel 2955,Fortaleza,50
+2956,Juliana 2956,Recife,78
+2957,Igor 2957,Curitiba,61
+2958,Ana 2958,Recife,66
+2959,Igor 2959,Recife,77
+2960,Igor 2960,Rio de Janeiro,38
+2961,Carlos 2961,Belo Horizonte,40
+2962,Helena 2962,Porto Alegre,47
+2963,Carlos 2963,Fortaleza,35
+2964,Carlos 2964,Porto Alegre,63
+2965,Daniela 2965,Recife,66
+2966,Eduardo 2966,Rio de Janeiro,25
+2967,Gabriel 2967,Salvador,27
+2968,Eduardo 2968,Porto Alegre,31
+2969,Igor 2969,Belo Horizonte,69
+2970,Ana 2970,Porto Alegre,31
+2971,Eduardo 2971,Rio de Janeiro,58
+2972,Helena 2972,São Paulo,25
+2973,Daniela 2973,Fortaleza,69
+2974,Fernanda 2974,Belo Horizonte,26
+2975,Daniela 2975,Belo Horizonte,40
+2976,Fernanda 2976,Salvador,80
+2977,Helena 2977,Porto Alegre,58
+2978,Fernanda 2978,Porto Alegre,34
+2979,Juliana 2979,Fortaleza,18
+2980,Igor 2980,Recife,50
+2981,Fernanda 2981,Belo Horizonte,69
+2982,Carlos 2982,Fortaleza,68
+2983,Eduardo 2983,São Paulo,53
+2984,Helena 2984,Belo Horizonte,20
+2985,Ana 2985,Rio de Janeiro,36
+2986,Juliana 2986,Curitiba,46
+2987,Gabriel 2987,Fortaleza,38
+2988,Helena 2988,Rio de Janeiro,40
+2989,Juliana 2989,Salvador,73
+2990,Daniela 2990,Porto Alegre,33
+2991,Eduardo 2991,Recife,25
+2992,Igor 2992,Porto Alegre,51
+2993,Gabriel 2993,Belo Horizonte,75
+2994,Carlos 2994,Rio de Janeiro,78
+2995,Daniela 2995,São Paulo,62
+2996,Igor 2996,Porto Alegre,47
+2997,Ana 2997,Belo Horizonte,70
+2998,Ana 2998,Rio de Janeiro,43
+2999,Ana 2999,Recife,78
+3000,Helena 3000,Belo Horizonte,63
